@@ -205,3 +205,5 @@ powershell -ExecutionPolicy Bypass -File slides/source/pptx_to_pdf.ps1
 ```
 
 To replace the `Group11` placeholder with your group number, run `python scripts/set_group_number.py NN`, then rebuild the report and slides.
+
+
