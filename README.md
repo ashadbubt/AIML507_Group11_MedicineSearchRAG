@@ -2,8 +2,8 @@
 
 **AIML507 course project, Group11**
 
-* **Md Mashiur Rahaman Mazumder** (ID 2026-3-74-007)
-* **Ashaduz Zaman Bhuiyan** (ID 2026-3-74-011)
+* **Md Mashiur Rahaman Mazumder** (ID: 2026-3-74-007)
+* **Ashaduz Zaman Bhuiyan** (ID: 2026-3-74-011)
 
 **Repository:** https://github.com/ashadbubt/AIML507_Group11_MedicineSearchRAG
 
