@@ -1,0 +1,4 @@
+system,accuracy,acc_exact_lookup,acc_misspelled_ambiguous,acc_multi_condition,acc_unsupported,precision,recall,f1,faithfulness,retrieval_precision,retrieval_recall,abstention_on_unsupported,false_abstention_rate,avg_retries,latency_ms_mean,latency_ms_p95,llm_calls_mean,llm_tokens_mean,context_tokens_est_mean
+Vector RAG,0.0,0.0,0.0,0.0,0.0,0.3511,0.6986,0.3814,1.0,0.3511,0.6986,0.0,0.0,0.0,7.278,7.8,0.0,0.0,121.58
+Single-agent hybrid,0.9,1.0,0.8,1.0,0.6,0.9644,0.9937,0.9667,1.0,0.9644,0.9937,0.6,0.0,0.0,7.88,9.055,0.0,0.0,98.36
+Multi-agent (ours),1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,0.3241,1.0,1.0,0.0,0.08,12.104,15.365,0.0,0.0,249.28

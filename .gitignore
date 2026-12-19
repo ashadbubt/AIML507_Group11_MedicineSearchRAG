@@ -1,0 +1,11 @@
+.env
+.venv/
+venv/
+__pycache__/
+*.pyc
+data/medicines.db
+data/chroma/
+.streamlit/secrets.toml
+report/source/~$*
+slides/~$*
+.DS_Store

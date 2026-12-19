@@ -1,0 +1,9 @@
+{
+  "llm_provider": "offline",
+  "llm_model": "none",
+  "n_records": 317,
+  "n_questions": 50,
+  "top_k": 10,
+  "baseline_k": 5,
+  "max_retries": 2
+}

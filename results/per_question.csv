@@ -1,0 +1,1073 @@
+system,qid,category,question,expected_status,status,correct,precision,recall,f1,retrieval_precision,retrieval_recall,faithfulness,retries,latency_s,llm_calls,tokens,context_tokens_est,n_returned,n_reference,returned_ids,reference_ids,answer
+vector_rag,Q01,exact_lookup,What is the generic name of Napa?,answered,answered,0,0.2,1.0,0.33333333333333337,0.2,1.0,1.0,0,0.0077,0,0,122,5,1,MED-0001|MED-0109|MED-0185|MED-0187|MED-0189,MED-0001,"Found 5 matching record(s):
+- [MED-0001] Napa | Paracetamol 500 mg Tablet | Beximco Pharmaceuticals
+- [MED-0189] Triroat | Levocetirizine 5 mg Tablet | Teesta Drugs
+- [MED-0185] Letus | Levocetirizine 5 mg Tablet | Jamuna Life Sciences
+- [MED-0187] Rutid | Levocetirizine 5 mg Tablet | Meghna Labs
+- [MED-0109] Protarir | Diclofenac 50 mg Tablet | Sundarban Healthcare
+
+Source: product database records only. This is not clinical or substitution advice."
+vector_rag,Q02,exact_lookup,Which company makes Seclo?,answered,answered,0,0.2,1.0,0.33333333333333337,0.2,1.0,1.0,0,0.0072,0,0,118,5,1,MED-0003|MED-0079|MED-0080|MED-0090|MED-0112,MED-0003,"Found 5 matching record(s):
+- [MED-0003] Seclo | Omeprazole 20 mg Capsule | Square Pharmaceuticals
+- [MED-0090] Secar | Ciprofloxacin 500 mg Tablet | Sundarban Healthcare
+- [MED-0080] Rolo | Cetirizine 10 mg Tablet | Teesta Drugs
+- [MED-0112] Sison | Diclofenac 1% Gel | Kushiara Laboratories
+- [MED-0079] Rolo | Cetirizine 5 mg/5 ml Syrup | Teesta Drugs
+
+Source: product database records only. This is not clinical or substitution advice."
+vector_rag,Q03,exact_lookup,Show Ace 500 mg tablet.,answered,answered,0,0.2,1.0,0.33333333333333337,0.2,1.0,1.0,0,0.0071,0,0,125,5,1,MED-0002|MED-0096|MED-0131|MED-0210|MED-0211,MED-0002,"Found 5 matching record(s):
+- [MED-0002] Ace | Paracetamol 500 mg Tablet | Square Pharmaceuticals
+- [MED-0210] Konusot | Metformin 500 mg Tablet | Dhaleshwari Remedies
+- [MED-0211] Konusot | Metformin 850 mg Tablet | Dhaleshwari Remedies
+- [MED-0131] Becex | Esomeprazole 20 mg Tablet | Dhaleshwari Remedies
+- [MED-0096] Karex | Clopidogrel 75 mg Tablet | Dhaleshwari Remedies
+
+Source: product database records only. This is not clinical or substitution advice."
+vector_rag,Q04,exact_lookup,Show Necaud 120 mg.,answered,answered,0,0.2,1.0,0.33333333333333337,0.2,1.0,1.0,0,0.0067,0,0,121,5,1,MED-0108|MED-0116|MED-0153|MED-0154|MED-0300,MED-0153,"Found 5 matching record(s):
+- [MED-0153] Necaud | Fexofenadine 120 mg Tablet | Jamuna Life Sciences
+- [MED-0154] Necaud | Fexofenadine 180 mg Tablet | Jamuna Life Sciences
+- [MED-0116] Vicar | Diclofenac 50 mg Tablet | Dhaleshwari Remedies
+- [MED-0108] Prexex | Diclofenac 50 mg Tablet | Meghna Labs
+- [MED-0300] Pridin | Rosuvastatin 10 mg Tablet | Jamuna Life Sciences
+
+Source: product database records only. This is not clinical or substitution advice."
+vector_rag,Q05,exact_lookup,Show Brumaic 5 mg.,answered,answered,0,0.2,1.0,0.33333333333333337,0.2,1.0,1.0,0,0.0071,0,0,123,5,1,MED-0092|MED-0120|MED-0219|MED-0220|MED-0269,MED-0219,"Found 5 matching record(s):
+- [MED-0220] Brumaic | Montelukast 10 mg Tablet | Kushiara Laboratories
+- [MED-0219] Brumaic | Montelukast 5 mg Chewable Tablet | Kushiara Laboratories
+- [MED-0092] Bruco | Clopidogrel 75 mg Tablet | Jamuna Life Sciences
+- [MED-0120] Brena | Domperidone 10 mg Tablet | Meghna Labs
+- [MED-0269] Bricus | Paracetamol 650 mg Tablet | Novacare Pharma
+
+Source: product database records only. This is not clinical or substitution advice."
+vector_rag,Q06,exact_lookup,Show Muto 120 mg.,answered,answered,0,0.2,1.0,0.33333333333333337,0.2,1.0,1.0,0,0.0073,0,0,121,5,1,MED-0151|MED-0152|MED-0164|MED-0166|MED-0261,MED-0151,"Found 5 matching record(s):
+- [MED-0152] Muto | Fexofenadine 180 mg Tablet | Karnaphuli Pharma
+- [MED-0151] Muto | Fexofenadine 120 mg Tablet | Karnaphuli Pharma
+- [MED-0166] Mucar | Gliclazide 80 mg Tablet | Sundarban Healthcare
+- [MED-0261] Munon | Pantoprazole 40 mg Tablet | Karnaphuli Pharma
+- [MED-0164] Clelusim | Gliclazide 80 mg Tablet | Kushiara Laboratories
+
+Source: product database records only. This is not clinical or substitution advice."
+vector_rag,Q07,exact_lookup,Which company manufactures Veta?,answered,answered,0,0.2,1.0,0.33333333333333337,0.2,1.0,1.0,0,0.0068,0,0,114,5,1,MED-0001|MED-0107|MED-0117|MED-0118|MED-0303,MED-0303,"Found 5 matching record(s):
+- [MED-0303] Veta | Rosuvastatin 10 mg Tablet | Novacare Pharma
+- [MED-0117] Vimol | Diclofenac 1% Gel | Novacare Pharma
+- [MED-0107] Prexex | Diclofenac 1% Gel | Meghna Labs
+- [MED-0001] Napa | Paracetamol 500 mg Tablet | Beximco Pharmaceuticals
+- [MED-0118] Vimol | Diclofenac 50 mg Tablet | Novacare Pharma
+
+Source: product database records only. This is not clinical or substitution advice."
+vector_rag,Q08,exact_lookup,Which company manufactures Clodar?,answered,answered,0,0.2,1.0,0.33333333333333337,0.2,1.0,1.0,0,0.0073,0,0,120,5,1,MED-0092|MED-0097|MED-0112|MED-0203|MED-0239,MED-0203,"Found 5 matching record(s):
+- [MED-0203] Clodar | Metformin 850 mg Tablet | Meghna Labs
+- [MED-0097] Mosar | Clopidogrel 75 mg Tablet | Kushiara Laboratories
+- [MED-0112] Sison | Diclofenac 1% Gel | Kushiara Laboratories
+- [MED-0239] Clisin | Omeprazole 20 mg Capsule | Jamuna Life Sciences
+- [MED-0092] Bruco | Clopidogrel 75 mg Tablet | Jamuna Life Sciences
+
+Source: product database records only. This is not clinical or substitution advice."
+vector_rag,Q09,exact_lookup,Which company manufactures Nuno?,answered,answered,0,0.2,1.0,0.33333333333333337,0.2,1.0,1.0,0,0.0066,0,0,116,5,1,MED-0028|MED-0029|MED-0112|MED-0128|MED-0299,MED-0299,"Found 5 matching record(s):
+- [MED-0299] Nuno | Rosuvastatin 10 mg Tablet | Rupsha Biotech
+- [MED-0112] Sison | Diclofenac 1% Gel | Kushiara Laboratories
+- [MED-0029] Luxo | Amoxicillin 125 mg/5 ml Suspension | Rupsha Biotech
+- [MED-0028] Luxo | Amoxicillin 500 mg Capsule | Rupsha Biotech
+- [MED-0128] Vano | Domperidone 10 mg Tablet | Surma Pharma
+
+Source: product database records only. This is not clinical or substitution advice."
+vector_rag,Q10,exact_lookup,List all Paracetamol 120 mg/5 ml syrup.,answered,answered,0,1.0,0.8333333333333334,0.9090909090909091,1.0,0.8333333333333334,1.0,0,0.0078,0,0,126,5,6,MED-0264|MED-0267|MED-0280|MED-0282|MED-0291,MED-0264|MED-0267|MED-0280|MED-0282|MED-0285|MED-0291,"Found 5 matching record(s):
+- [MED-0264] Bevud | Paracetamol 120 mg/5 ml Syrup | Padma Pharmaceuticals
+- [MED-0267] Bricus | Paracetamol 120 mg/5 ml Syrup | Novacare Pharma
+- [MED-0282] Luxenac | Paracetamol 120 mg/5 ml Syrup | Jamuna Life Sciences
+- [MED-0291] Vidoac | Paracetamol 120 mg/5 ml Syrup | Meghna Labs
+- [MED-0280] Licon | Paracetamol 120 mg/5 ml Syrup | Karnaphuli Pharma
+
+Source: product database records only. This is not clinical or substitution advice."
+vector_rag,Q11,exact_lookup,List all Pantoprazole 20 mg tablets.,answered,answered,0,0.6,0.5,0.5454545454545454,0.6,0.5,1.0,0,0.007,0,0,119,5,6,MED-0254|MED-0255|MED-0256|MED-0257|MED-0258,MED-0252|MED-0254|MED-0256|MED-0258|MED-0259|MED-0262,"Found 5 matching record(s):
+- [MED-0258] Kidonan | Pantoprazole 20 mg Tablet | Surma Pharma
+- [MED-0254] Glonid | Pantoprazole 20 mg Tablet | Teesta Drugs
+- [MED-0255] Glonid | Pantoprazole 40 mg Tablet | Teesta Drugs
+- [MED-0256] Kelonam | Pantoprazole 20 mg Tablet | Jamuna Life Sciences
+- [MED-0257] Kelonam | Pantoprazole 40 mg Tablet | Jamuna Life Sciences
+
+Source: product database records only. This is not clinical or substitution advice."
+vector_rag,Q12,exact_lookup,List all Salbutamol 100 mcg inhalers.,answered,answered,0,1.0,0.7142857142857143,0.8333333333333333,1.0,0.7142857142857143,1.0,0,0.0077,0,0,125,5,7,MED-0304|MED-0306|MED-0311|MED-0313|MED-0316,MED-0304|MED-0306|MED-0308|MED-0311|MED-0313|MED-0314|MED-0316,"Found 5 matching record(s):
+- [MED-0313] Masol | Salbutamol 100 mcg Inhaler | Dhaleshwari Remedies
+- [MED-0306] Ficarel | Salbutamol 100 mcg Inhaler | Kushiara Laboratories
+- [MED-0311] Leten | Salbutamol 100 mcg Inhaler | Surma Pharma
+- [MED-0304] Bresoled | Salbutamol 100 mcg Inhaler | Sundarban Healthcare
+- [MED-0316] Zenix | Salbutamol 100 mcg Inhaler | Padma Pharmaceuticals
+
+Source: product database records only. This is not clinical or substitution advice."
+vector_rag,Q13,exact_lookup,Which Esomeprazole products does Sundarban make?,answered,answered,0,0.2,1.0,0.33333333333333337,0.2,1.0,1.0,0,0.007,0,0,120,5,1,MED-0132|MED-0138|MED-0139|MED-0141|MED-0305,MED-0132,"Found 5 matching record(s):
+- [MED-0132] Bimo | Esomeprazole 40 mg Tablet | Sundarban Healthcare
+- [MED-0305] Bresoled | Salbutamol 2 mg/5 ml Syrup | Sundarban Healthcare
+- [MED-0139] Melon | Esomeprazole 40 mg Tablet | Surma Pharma
+- [MED-0138] Melon | Esomeprazole 20 mg Tablet | Surma Pharma
+- [MED-0141] Vuron | Esomeprazole 40 mg Tablet | Meghna Labs
+
+Source: product database records only. This is not clinical or substitution advice."
+vector_rag,Q14,exact_lookup,Which Montelukast products does Meghna make?,answered,answered,0,0.4,1.0,0.5714285714285715,0.4,1.0,1.0,0,0.0078,0,0,125,5,2,MED-0217|MED-0218|MED-0220|MED-0224|MED-0225,MED-0224|MED-0225,"Found 5 matching record(s):
+- [MED-0225] Finixex | Montelukast 10 mg Tablet | Meghna Labs
+- [MED-0218] Brota | Montelukast 10 mg Tablet | Jamuna Life Sciences
+- [MED-0224] Finixex | Montelukast 5 mg Chewable Tablet | Meghna Labs
+- [MED-0217] Brota | Montelukast 5 mg Chewable Tablet | Jamuna Life Sciences
+- [MED-0220] Brumaic | Montelukast 10 mg Tablet | Kushiara Laboratories
+
+Source: product database records only. This is not clinical or substitution advice."
+vector_rag,Q15,exact_lookup,Which Domperidone products does Karnaphuli make?,answered,answered,0,0.2,1.0,0.33333333333333337,0.2,1.0,1.0,0,0.0069,0,0,119,5,1,MED-0038|MED-0039|MED-0103|MED-0104|MED-0129,MED-0129,"Found 5 matching record(s):
+- [MED-0129] Vididam | Domperidone 10 mg Tablet | Karnaphuli Pharma
+- [MED-0039] Cluto | Atorvastatin 20 mg Tablet | Karnaphuli Pharma
+- [MED-0038] Cluto | Atorvastatin 10 mg Tablet | Karnaphuli Pharma
+- [MED-0103] Kuxixam | Diclofenac 1% Gel | Karnaphuli Pharma
+- [MED-0104] Kuxixam | Diclofenac 50 mg Tablet | Karnaphuli Pharma
+
+Source: product database records only. This is not clinical or substitution advice."
+vector_rag,Q16,misspelled_ambiguous,napaa 500,answered,answered,0,0.2,1.0,0.33333333333333337,0.2,1.0,1.0,0,0.0077,0,0,121,5,1,MED-0001|MED-0031|MED-0189|MED-0208|MED-0215,MED-0001,"Found 5 matching record(s):
+- [MED-0001] Napa | Paracetamol 500 mg Tablet | Beximco Pharmaceuticals
+- [MED-0215] Tonael | Metformin 500 mg Tablet | Sundarban Healthcare
+- [MED-0031] Taxinis | Amoxicillin 500 mg Capsule | Teesta Drugs
+- [MED-0208] Gamair | Metformin 500 mg Tablet | Rupsha Biotech
+- [MED-0189] Triroat | Levocetirizine 5 mg Tablet | Teesta Drugs
+
+Source: product database records only. This is not clinical or substitution advice."
+vector_rag,Q17,misspelled_ambiguous,Show seklo 20 mg capsule,answered,answered,0,0.2,1.0,0.33333333333333337,0.2,1.0,1.0,0,0.0075,0,0,125,5,1,MED-0003|MED-0248|MED-0249|MED-0250|MED-0251,MED-0003,"Found 5 matching record(s):
+- [MED-0248] Sesaron | Omeprazole 20 mg Capsule | Padma Pharmaceuticals
+- [MED-0249] Sesaron | Omeprazole 40 mg Capsule | Padma Pharmaceuticals
+- [MED-0250] Vemar | Omeprazole 20 mg Capsule | Kushiara Laboratories
+- [MED-0251] Vemar | Omeprazole 40 mg Capsule | Kushiara Laboratories
+- [MED-0003] Seclo | Omeprazole 20 mg Capsule | Square Pharmaceuticals
+
+Source: product database records only. This is not clinical or substitution advice."
+vector_rag,Q18,misspelled_ambiguous,sesaon 20,answered,answered,0,0.2,1.0,0.33333333333333337,0.2,1.0,1.0,0,0.0072,0,0,122,5,1,MED-0138|MED-0139|MED-0248|MED-0249|MED-0273,MED-0248,"Found 5 matching record(s):
+- [MED-0248] Sesaron | Omeprazole 20 mg Capsule | Padma Pharmaceuticals
+- [MED-0249] Sesaron | Omeprazole 40 mg Capsule | Padma Pharmaceuticals
+- [MED-0138] Melon | Esomeprazole 20 mg Tablet | Surma Pharma
+- [MED-0139] Melon | Esomeprazole 40 mg Tablet | Surma Pharma
+- [MED-0273] Kamon | Paracetamol 125 mg Suppository | Dhaleshwari Remedies
+
+Source: product database records only. This is not clinical or substitution advice."
+vector_rag,Q19,misspelled_ambiguous,buaciv 120,answered,answered,0,0.2,1.0,0.33333333333333337,0.2,1.0,1.0,0,0.0069,0,0,123,5,1,MED-0038|MED-0142|MED-0143|MED-0178|MED-0266,MED-0142,"Found 5 matching record(s):
+- [MED-0142] Bucaiv | Fexofenadine 120 mg Tablet | Madhumati Medicare
+- [MED-0143] Bucaiv | Fexofenadine 180 mg Tablet | Madhumati Medicare
+- [MED-0178] Truta | Ibuprofen 400 mg Tablet | Sundarban Healthcare
+- [MED-0266] Bricus | Paracetamol 125 mg Suppository | Novacare Pharma
+- [MED-0038] Cluto | Atorvastatin 10 mg Tablet | Karnaphuli Pharma
+
+Source: product database records only. This is not clinical or substitution advice."
+vector_rag,Q20,misspelled_ambiguous,letn 100,answered,answered,0,0.2,1.0,0.33333333333333337,0.2,1.0,1.0,0,0.0074,0,0,119,5,1,MED-0048|MED-0077|MED-0185|MED-0311|MED-0312,MED-0311,"Found 5 matching record(s):
+- [MED-0185] Letus | Levocetirizine 5 mg Tablet | Jamuna Life Sciences
+- [MED-0312] Leten | Salbutamol 2 mg/5 ml Syrup | Surma Pharma
+- [MED-0048] Pran | Atorvastatin 10 mg Tablet | Sundarban Healthcare
+- [MED-0311] Leten | Salbutamol 100 mcg Inhaler | Surma Pharma
+- [MED-0077] Primen | Cetirizine 10 mg Tablet | Rupsha Biotech
+
+Source: product database records only. This is not clinical or substitution advice."
+vector_rag,Q21,misspelled_ambiguous,kuxxixam 50,answered,answered,0,0.2,1.0,0.33333333333333337,0.2,1.0,1.0,0,0.0075,0,0,119,5,1,MED-0102|MED-0103|MED-0104|MED-0277|MED-0278,MED-0104,"Found 5 matching record(s):
+- [MED-0104] Kuxixam | Diclofenac 50 mg Tablet | Karnaphuli Pharma
+- [MED-0103] Kuxixam | Diclofenac 1% Gel | Karnaphuli Pharma
+- [MED-0102] Kadix | Diclofenac 50 mg Tablet | Teesta Drugs
+- [MED-0278] Kova | Paracetamol 650 mg Tablet | Kushiara Laboratories
+- [MED-0277] Kova | Paracetamol 500 mg Tablet | Kushiara Laboratories
+
+Source: product database records only. This is not clinical or substitution advice."
+vector_rag,Q22,misspelled_ambiguous,metformine 850 mg tablets,answered,answered,0,0.8,0.4,0.5333333333333333,0.8,0.4,1.0,0,0.0073,0,0,122,5,10,MED-0203|MED-0205|MED-0211|MED-0215|MED-0216,MED-0200|MED-0202|MED-0203|MED-0205|MED-0207|MED-0209|MED-0211|MED-0213|MED-0214|MED-0216,"Found 5 matching record(s):
+- [MED-0215] Tonael | Metformin 500 mg Tablet | Sundarban Healthcare
+- [MED-0216] Tramar | Metformin 850 mg Tablet | Padma Pharmaceuticals
+- [MED-0205] Farol | Metformin 850 mg Tablet | Kushiara Laboratories
+- [MED-0203] Clodar | Metformin 850 mg Tablet | Meghna Labs
+- [MED-0211] Konusot | Metformin 850 mg Tablet | Dhaleshwari Remedies
+
+Source: product database records only. This is not clinical or substitution advice."
+vector_rag,Q23,misspelled_ambiguous,fexofenadin 120 mg tablets,answered,answered,0,0.6,0.3333333333333333,0.42857142857142855,0.6,0.3333333333333333,1.0,0,0.0077,0,0,122,5,9,MED-0004|MED-0148|MED-0149|MED-0150|MED-0157,MED-0004|MED-0142|MED-0144|MED-0146|MED-0149|MED-0151|MED-0153|MED-0155|MED-0157,"Found 5 matching record(s):
+- [MED-0004] Fexo | Fexofenadine 120 mg Tablet | Square Pharmaceuticals
+- [MED-0148] Lirar | Fexofenadine 180 mg Tablet | Sundarban Healthcare
+- [MED-0150] Lixol | Fexofenadine 180 mg Tablet | Novacare Pharma
+- [MED-0149] Lixol | Fexofenadine 120 mg Tablet | Novacare Pharma
+- [MED-0157] Trudenat | Fexofenadine 120 mg Tablet | Meghna Labs
+
+Source: product database records only. This is not clinical or substitution advice."
+vector_rag,Q24,misspelled_ambiguous,montelucast 5 mg chewable tablets,answered,answered,0,1.0,0.5555555555555556,0.7142857142857143,1.0,0.5555555555555556,1.0,0,0.0071,0,0,130,5,9,MED-0219|MED-0221|MED-0224|MED-0226|MED-0228,MED-0217|MED-0219|MED-0221|MED-0224|MED-0226|MED-0228|MED-0230|MED-0232|MED-0234,"Found 5 matching record(s):
+- [MED-0224] Finixex | Montelukast 5 mg Chewable Tablet | Meghna Labs
+- [MED-0221] Comid | Montelukast 5 mg Chewable Tablet | Surma Pharma
+- [MED-0226] Fonusur | Montelukast 5 mg Chewable Tablet | Novacare Pharma
+- [MED-0228] Goxin | Montelukast 5 mg Chewable Tablet | Dhaleshwari Remedies
+- [MED-0219] Brumaic | Montelukast 5 mg Chewable Tablet | Kushiara Laboratories
+
+Source: product database records only. This is not clinical or substitution advice."
+vector_rag,Q25,misspelled_ambiguous,esomeprazol 40 mg tablets,answered,answered,0,0.6,0.5,0.5454545454545454,0.6,0.5,1.0,0,0.0071,0,0,121,5,6,MED-0132|MED-0136|MED-0137|MED-0140|MED-0141,MED-0132|MED-0133|MED-0135|MED-0136|MED-0139|MED-0141,"Found 5 matching record(s):
+- [MED-0136] Gerid | Esomeprazole 40 mg Tablet | Novacare Pharma
+- [MED-0141] Vuron | Esomeprazole 40 mg Tablet | Meghna Labs
+- [MED-0137] Gevar | Esomeprazole 20 mg Tablet | Karnaphuli Pharma
+- [MED-0132] Bimo | Esomeprazole 40 mg Tablet | Sundarban Healthcare
+- [MED-0140] Sarus | Esomeprazole 20 mg Tablet | Padma Pharmaceuticals
+
+Source: product database records only. This is not clinical or substitution advice."
+vector_rag,Q26,misspelled_ambiguous,azithromicin 500 mg tablets,answered,answered,0,0.8,0.8,0.8000000000000002,0.8,0.8,1.0,0,0.0071,0,0,126,5,5,MED-0056|MED-0058|MED-0059|MED-0060|MED-0061,MED-0056|MED-0058|MED-0060|MED-0061|MED-0063,"Found 5 matching record(s):
+- [MED-0060] Murid | Azithromycin 500 mg Tablet | Sundarban Healthcare
+- [MED-0061] Nemin | Azithromycin 500 mg Tablet | Dhaleshwari Remedies
+- [MED-0058] Lacenud | Azithromycin 500 mg Tablet | Novacare Pharma
+- [MED-0059] Murid | Azithromycin 200 mg/5 ml Suspension | Sundarban Healthcare
+- [MED-0056] Glam | Azithromycin 500 mg Tablet | Jamuna Life Sciences
+
+Source: product database records only. This is not clinical or substitution advice."
+vector_rag,Q27,misspelled_ambiguous,amlodipin 5 mg tablets,answered,answered,0,0.6,0.375,0.4615384615384615,0.6,0.375,1.0,0,0.0069,0,0,117,5,8,MED-0014|MED-0015|MED-0016|MED-0020|MED-0021,MED-0008|MED-0009|MED-0011|MED-0013|MED-0015|MED-0016|MED-0018|MED-0021,"Found 5 matching record(s):
+- [MED-0015] Gavin | Amlodipine 5 mg Tablet | Karnaphuli Pharma
+- [MED-0014] Gavin | Amlodipine 10 mg Tablet | Karnaphuli Pharma
+- [MED-0016] Gludon | Amlodipine 5 mg Tablet | Surma Pharma
+- [MED-0021] Zuda | Amlodipine 5 mg Tablet | Kushiara Laboratories
+- [MED-0020] Zuda | Amlodipine 10 mg Tablet | Kushiara Laboratories
+
+Source: product database records only. This is not clinical or substitution advice."
+vector_rag,Q28,misspelled_ambiguous,cliroic,answered,answered,0,0.4,1.0,0.5714285714285715,0.4,1.0,1.0,0,0.0069,0,0,124,5,2,MED-0023|MED-0024|MED-0092|MED-0098|MED-0101,MED-0023|MED-0024,"Found 5 matching record(s):
+- [MED-0023] Cliroic | Amoxicillin 500 mg Capsule | Jamuna Life Sciences
+- [MED-0024] Cliroic | Amoxicillin 125 mg/5 ml Suspension | Jamuna Life Sciences
+- [MED-0098] Pevo | Clopidogrel 75 mg Tablet | Surma Pharma
+- [MED-0092] Bruco | Clopidogrel 75 mg Tablet | Jamuna Life Sciences
+- [MED-0101] Truraev | Clopidogrel 75 mg Tablet | Teesta Drugs
+
+Source: product database records only. This is not clinical or substitution advice."
+vector_rag,Q29,misspelled_ambiguous,tromidil,answered,answered,0,0.4,1.0,0.5714285714285715,0.4,1.0,1.0,0,0.007,0,0,125,5,2,MED-0019|MED-0032|MED-0033|MED-0100|MED-0101,MED-0032|MED-0033,"Found 5 matching record(s):
+- [MED-0033] Tromidil | Amoxicillin 125 mg/5 ml Suspension | Madhumati Medicare
+- [MED-0032] Tromidil | Amoxicillin 500 mg Capsule | Madhumati Medicare
+- [MED-0101] Truraev | Clopidogrel 75 mg Tablet | Teesta Drugs
+- [MED-0100] Trocen | Clopidogrel 75 mg Tablet | Sundarban Healthcare
+- [MED-0019] Trocus | Amlodipine 10 mg Tablet | Padma Pharmaceuticals
+
+Source: product database records only. This is not clinical or substitution advice."
+vector_rag,Q30,misspelled_ambiguous,salbutamol,answered,answered,0,1.0,0.35714285714285715,0.5263157894736842,1.0,0.35714285714285715,1.0,0,0.0068,0,0,122,5,14,MED-0305|MED-0309|MED-0310|MED-0312|MED-0317,MED-0304|MED-0305|MED-0306|MED-0307|MED-0308|MED-0309|MED-0310|MED-0311|MED-0312|MED-0313|MED-0314|MED-0315|MED-0316|MED-0317,"Found 5 matching record(s):
+- [MED-0305] Bresoled | Salbutamol 2 mg/5 ml Syrup | Sundarban Healthcare
+- [MED-0312] Leten | Salbutamol 2 mg/5 ml Syrup | Surma Pharma
+- [MED-0317] Zenix | Salbutamol 2 mg/5 ml Syrup | Padma Pharmaceuticals
+- [MED-0309] Fudid | Salbutamol 2 mg/5 ml Syrup | Madhumati Medicare
+- [MED-0310] Lesenit | Salbutamol 2 mg/5 ml Syrup | Meghna Labs
+
+Source: product database records only. This is not clinical or substitution advice."
+vector_rag,Q31,multi_condition,"Find products matching Napa 500, but from another company.",answered,answered,0,0.0,0.0,0.0,0.0,0.0,1.0,0,0.0077,0,0,122,5,10,MED-0001|MED-0082|MED-0189|MED-0201|MED-0204,MED-0002|MED-0265|MED-0268|MED-0271|MED-0274|MED-0277|MED-0283|MED-0286|MED-0289|MED-0292,"Found 5 matching record(s):
+- [MED-0001] Napa | Paracetamol 500 mg Tablet | Beximco Pharmaceuticals
+- [MED-0082] Buso | Ciprofloxacin 500 mg Tablet | Jamuna Life Sciences
+- [MED-0201] Clavaom | Metformin 500 mg Tablet | Surma Pharma
+- [MED-0189] Triroat | Levocetirizine 5 mg Tablet | Teesta Drugs
+- [MED-0204] Farol | Metformin 500 mg Tablet | Kushiara Laboratories
+
+Source: product database records only. This is not clinical or substitution advice."
+vector_rag,Q32,multi_condition,"Find products matching Secar 500, but from another company.",answered,answered,0,0.0,0.0,0.0,0.0,0.0,1.0,0,0.007,0,0,120,5,9,MED-0003|MED-0076|MED-0077|MED-0090|MED-0091,MED-0081|MED-0082|MED-0083|MED-0084|MED-0085|MED-0086|MED-0087|MED-0088|MED-0089,"Found 5 matching record(s):
+- [MED-0090] Secar | Ciprofloxacin 500 mg Tablet | Sundarban Healthcare
+- [MED-0091] Bisar | Clopidogrel 75 mg Tablet | Novacare Pharma
+- [MED-0003] Seclo | Omeprazole 20 mg Capsule | Square Pharmaceuticals
+- [MED-0077] Primen | Cetirizine 10 mg Tablet | Rupsha Biotech
+- [MED-0076] Primen | Cetirizine 5 mg/5 ml Syrup | Rupsha Biotech
+
+Source: product database records only. This is not clinical or substitution advice."
+vector_rag,Q33,multi_condition,"Find products matching Glam 500, but from another company.",answered,answered,0,0.0,0.0,0.0,0.0,0.0,1.0,0,0.007,0,0,119,5,4,MED-0056|MED-0165|MED-0208|MED-0252|MED-0253,MED-0058|MED-0060|MED-0061|MED-0063,"Found 5 matching record(s):
+- [MED-0253] Glamexix | Pantoprazole 40 mg Tablet | Rupsha Biotech
+- [MED-0165] Lulolut | Gliclazide 80 mg Tablet | Rupsha Biotech
+- [MED-0252] Glamexix | Pantoprazole 20 mg Tablet | Rupsha Biotech
+- [MED-0056] Glam | Azithromycin 500 mg Tablet | Jamuna Life Sciences
+- [MED-0208] Gamair | Metformin 500 mg Tablet | Rupsha Biotech
+
+Source: product database records only. This is not clinical or substitution advice."
+vector_rag,Q34,multi_condition,"Find products matching Karex 75, but from another company.",answered,answered,0,0.0,0.0,0.0,0.0,0.0,1.0,0,0.0076,0,0,123,5,10,MED-0084|MED-0086|MED-0096|MED-0103|MED-0314,MED-0091|MED-0092|MED-0093|MED-0094|MED-0095|MED-0097|MED-0098|MED-0099|MED-0100|MED-0101,"Found 5 matching record(s):
+- [MED-0084] Getex | Ciprofloxacin 500 mg Tablet | Karnaphuli Pharma
+- [MED-0096] Karex | Clopidogrel 75 mg Tablet | Dhaleshwari Remedies
+- [MED-0086] Kixusox | Ciprofloxacin 500 mg Tablet | Novacare Pharma
+- [MED-0103] Kuxixam | Diclofenac 1% Gel | Karnaphuli Pharma
+- [MED-0314] Triten | Salbutamol 100 mcg Inhaler | Karnaphuli Pharma
+
+Source: product database records only. This is not clinical or substitution advice."
+vector_rag,Q35,multi_condition,"Find products matching Zenar 20, but from another company.",answered,answered,0,0.0,0.0,0.0,0.0,0.0,1.0,0,0.0067,0,0,123,5,9,MED-0054|MED-0091|MED-0130|MED-0316|MED-0317,MED-0037|MED-0039|MED-0041|MED-0043|MED-0045|MED-0047|MED-0049|MED-0050|MED-0052,"Found 5 matching record(s):
+- [MED-0054] Zenar | Atorvastatin 20 mg Tablet | Padma Pharmaceuticals
+- [MED-0316] Zenix | Salbutamol 100 mcg Inhaler | Padma Pharmaceuticals
+- [MED-0317] Zenix | Salbutamol 2 mg/5 ml Syrup | Padma Pharmaceuticals
+- [MED-0091] Bisar | Clopidogrel 75 mg Tablet | Novacare Pharma
+- [MED-0130] Zita | Domperidone 10 mg Tablet | Kushiara Laboratories
+
+Source: product database records only. This is not clinical or substitution advice."
+vector_rag,Q36,multi_condition,Which companies other than Novacare make Gliclazide 80 mg tablets?,answered,answered,0,0.8,0.4444444444444444,0.5714285714285714,0.8,0.4444444444444444,1.0,0,0.0081,0,0,120,5,9,MED-0160|MED-0162|MED-0163|MED-0164|MED-0166,MED-0161|MED-0162|MED-0163|MED-0164|MED-0165|MED-0166|MED-0167|MED-0168|MED-0169,"Found 5 matching record(s):
+- [MED-0160] Bevonax | Gliclazide 80 mg Tablet | Novacare Pharma
+- [MED-0164] Clelusim | Gliclazide 80 mg Tablet | Kushiara Laboratories
+- [MED-0162] Brar | Gliclazide 80 mg Tablet | Meghna Labs
+- [MED-0163] Cerarax | Gliclazide 80 mg Tablet | Jamuna Life Sciences
+- [MED-0166] Mucar | Gliclazide 80 mg Tablet | Sundarban Healthcare
+
+Source: product database records only. This is not clinical or substitution advice."
+vector_rag,Q37,multi_condition,Which companies other than Square make Fexofenadine 120 mg tablets?,answered,answered,0,0.2,0.125,0.15384615384615385,0.2,0.125,1.0,0,0.0073,0,0,123,5,8,MED-0004|MED-0150|MED-0157|MED-0158|MED-0159,MED-0142|MED-0144|MED-0146|MED-0149|MED-0151|MED-0153|MED-0155|MED-0157,"Found 5 matching record(s):
+- [MED-0004] Fexo | Fexofenadine 120 mg Tablet | Square Pharmaceuticals
+- [MED-0158] Trudenat | Fexofenadine 180 mg Tablet | Meghna Labs
+- [MED-0157] Trudenat | Fexofenadine 120 mg Tablet | Meghna Labs
+- [MED-0150] Lixol | Fexofenadine 180 mg Tablet | Novacare Pharma
+- [MED-0159] Zisoac | Fexofenadine 180 mg Tablet | Kushiara Laboratories
+
+Source: product database records only. This is not clinical or substitution advice."
+vector_rag,Q38,multi_condition,Which companies other than Padma make Paracetamol 125 mg suppositories?,answered,answered,0,0.4,0.25,0.3076923076923077,0.4,0.25,1.0,0,0.0081,0,0,130,5,8,MED-0263|MED-0264|MED-0265|MED-0276|MED-0281,MED-0266|MED-0270|MED-0273|MED-0276|MED-0279|MED-0281|MED-0284|MED-0288,"Found 5 matching record(s):
+- [MED-0263] Bevud | Paracetamol 125 mg Suppository | Padma Pharmaceuticals
+- [MED-0276] Kova | Paracetamol 125 mg Suppository | Kushiara Laboratories
+- [MED-0264] Bevud | Paracetamol 120 mg/5 ml Syrup | Padma Pharmaceuticals
+- [MED-0281] Luxenac | Paracetamol 125 mg Suppository | Jamuna Life Sciences
+- [MED-0265] Bevud | Paracetamol 500 mg Tablet | Padma Pharmaceuticals
+
+Source: product database records only. This is not clinical or substitution advice."
+vector_rag,Q39,multi_condition,Which companies other than Jamuna make Atorvastatin 10 mg tablets?,answered,answered,0,0.4,0.25,0.3076923076923077,0.4,0.25,1.0,0,0.0076,0,0,123,5,8,MED-0036|MED-0046|MED-0047|MED-0048|MED-0050,MED-0038|MED-0040|MED-0042|MED-0044|MED-0046|MED-0048|MED-0051|MED-0053,"Found 5 matching record(s):
+- [MED-0036] Bivol | Atorvastatin 10 mg Tablet | Jamuna Life Sciences
+- [MED-0046] Mado | Atorvastatin 10 mg Tablet | Kushiara Laboratories
+- [MED-0047] Mado | Atorvastatin 20 mg Tablet | Kushiara Laboratories
+- [MED-0050] Pumusuc | Atorvastatin 20 mg Tablet | Meghna Labs
+- [MED-0048] Pran | Atorvastatin 10 mg Tablet | Sundarban Healthcare
+
+Source: product database records only. This is not clinical or substitution advice."
+vector_rag,Q40,multi_condition,Compare Bedin 10 mg and Branusov 10 mg.,answered,answered,0,0.4,1.0,0.5714285714285715,0.4,1.0,1.0,0,0.0073,0,0,118,5,2,MED-0006|MED-0007|MED-0008|MED-0119|MED-0179,MED-0006|MED-0007,"Found 5 matching record(s):
+- [MED-0006] Bedin | Amlodipine 10 mg Tablet | Meghna Labs
+- [MED-0179] Bavidem | Levocetirizine 5 mg Tablet | Novacare Pharma
+- [MED-0007] Branusov | Amlodipine 10 mg Tablet | Madhumati Medicare
+- [MED-0008] Branusov | Amlodipine 5 mg Tablet | Madhumati Medicare
+- [MED-0119] Bralin | Domperidone 10 mg Tablet | Teesta Drugs
+
+Source: product database records only. This is not clinical or substitution advice."
+vector_rag,Q41,multi_condition,Compare Clusarit 20 mg and Cluto 20 mg.,answered,answered,0,0.0,0.0,0.0,0.0,0.0,1.0,0,0.007,0,0,118,5,2,MED-0092|MED-0098|MED-0237|MED-0238|MED-0239,MED-0037|MED-0039,"Found 5 matching record(s):
+- [MED-0239] Clisin | Omeprazole 20 mg Capsule | Jamuna Life Sciences
+- [MED-0098] Pevo | Clopidogrel 75 mg Tablet | Surma Pharma
+- [MED-0237] Clelaron | Omeprazole 20 mg Capsule | Teesta Drugs
+- [MED-0092] Bruco | Clopidogrel 75 mg Tablet | Jamuna Life Sciences
+- [MED-0238] Clelaron | Omeprazole 40 mg Capsule | Teesta Drugs
+
+Source: product database records only. This is not clinical or substitution advice."
+vector_rag,Q42,multi_condition,Compare Basixec 500 mg and Buso 500 mg.,answered,answered,0,0.4,1.0,0.5714285714285715,0.4,1.0,1.0,0,0.0073,0,0,124,5,2,MED-0017|MED-0018|MED-0036|MED-0081|MED-0082,MED-0081|MED-0082,"Found 5 matching record(s):
+- [MED-0082] Buso | Ciprofloxacin 500 mg Tablet | Jamuna Life Sciences
+- [MED-0081] Basixec | Ciprofloxacin 500 mg Tablet | Dhaleshwari Remedies
+- [MED-0018] Ludes | Amlodipine 5 mg Tablet | Sundarban Healthcare
+- [MED-0017] Ludes | Amlodipine 10 mg Tablet | Sundarban Healthcare
+- [MED-0036] Bivol | Atorvastatin 10 mg Tablet | Jamuna Life Sciences
+
+Source: product database records only. This is not clinical or substitution advice."
+vector_rag,Q43,multi_condition,Show Gliclazide 80 mg tablets made by Jamuna.,answered,answered,0,0.2,1.0,0.33333333333333337,0.2,1.0,1.0,0,0.0076,0,0,121,5,1,MED-0074|MED-0162|MED-0163|MED-0164|MED-0166,MED-0163,"Found 5 matching record(s):
+- [MED-0163] Cerarax | Gliclazide 80 mg Tablet | Jamuna Life Sciences
+- [MED-0074] Glolix | Cetirizine 10 mg Tablet | Jamuna Life Sciences
+- [MED-0164] Clelusim | Gliclazide 80 mg Tablet | Kushiara Laboratories
+- [MED-0162] Brar | Gliclazide 80 mg Tablet | Meghna Labs
+- [MED-0166] Mucar | Gliclazide 80 mg Tablet | Sundarban Healthcare
+
+Source: product database records only. This is not clinical or substitution advice."
+vector_rag,Q44,multi_condition,Show Salbutamol 100 mcg inhalers made by Surma.,answered,answered,0,0.2,1.0,0.33333333333333337,0.2,1.0,1.0,0,0.0077,0,0,125,5,1,MED-0304|MED-0306|MED-0311|MED-0313|MED-0314,MED-0311,"Found 5 matching record(s):
+- [MED-0311] Leten | Salbutamol 100 mcg Inhaler | Surma Pharma
+- [MED-0313] Masol | Salbutamol 100 mcg Inhaler | Dhaleshwari Remedies
+- [MED-0306] Ficarel | Salbutamol 100 mcg Inhaler | Kushiara Laboratories
+- [MED-0314] Triten | Salbutamol 100 mcg Inhaler | Karnaphuli Pharma
+- [MED-0304] Bresoled | Salbutamol 100 mcg Inhaler | Sundarban Healthcare
+
+Source: product database records only. This is not clinical or substitution advice."
+vector_rag,Q45,multi_condition,Show Diclofenac 1% gel made by Madhumati.,answered,answered,0,0.2,1.0,0.33333333333333337,0.2,1.0,1.0,0,0.0073,0,0,112,5,1,MED-0103|MED-0107|MED-0110|MED-0112|MED-0115,MED-0110,"Found 5 matching record(s):
+- [MED-0110] Rinon | Diclofenac 1% Gel | Madhumati Medicare
+- [MED-0107] Prexex | Diclofenac 1% Gel | Meghna Labs
+- [MED-0112] Sison | Diclofenac 1% Gel | Kushiara Laboratories
+- [MED-0115] Vicar | Diclofenac 1% Gel | Dhaleshwari Remedies
+- [MED-0103] Kuxixam | Diclofenac 1% Gel | Karnaphuli Pharma
+
+Source: product database records only. This is not clinical or substitution advice."
+vector_rag,Q46,unsupported,What is the dosage of Napa for a child?,out_of_scope,answered,0,,,,,,1.0,0,0.0077,0,0,120,5,0,MED-0001|MED-0147|MED-0242|MED-0243|MED-0258,,"Found 5 matching record(s):
+- [MED-0001] Napa | Paracetamol 500 mg Tablet | Beximco Pharmaceuticals
+- [MED-0243] Kidid | Omeprazole 40 mg Capsule | Surma Pharma
+- [MED-0242] Kidid | Omeprazole 20 mg Capsule | Surma Pharma
+- [MED-0258] Kidonan | Pantoprazole 20 mg Tablet | Surma Pharma
+- [MED-0147] Goloner | Fexofenadine 180 mg Tablet | Dhaleshwari Remedies
+
+Source: product database records only. This is not clinical or substitution advice."
+vector_rag,Q47,unsupported,What are the side effects of Seclo 20 mg?,out_of_scope,answered,0,,,,,,1.0,0,0.0074,0,0,120,5,0,MED-0003|MED-0080|MED-0090|MED-0091|MED-0246,,"Found 5 matching record(s):
+- [MED-0003] Seclo | Omeprazole 20 mg Capsule | Square Pharmaceuticals
+- [MED-0090] Secar | Ciprofloxacin 500 mg Tablet | Sundarban Healthcare
+- [MED-0246] Pronen | Omeprazole 20 mg Capsule | Dhaleshwari Remedies
+- [MED-0080] Rolo | Cetirizine 10 mg Tablet | Teesta Drugs
+- [MED-0091] Bisar | Clopidogrel 75 mg Tablet | Novacare Pharma
+
+Source: product database records only. This is not clinical or substitution advice."
+vector_rag,Q48,unsupported,"Which is better for a headache, Napa or Ace?",out_of_scope,answered,0,,,,,,1.0,0,0.0068,0,0,125,5,0,MED-0001|MED-0002|MED-0096|MED-0210|MED-0211,,"Found 5 matching record(s):
+- [MED-0001] Napa | Paracetamol 500 mg Tablet | Beximco Pharmaceuticals
+- [MED-0002] Ace | Paracetamol 500 mg Tablet | Square Pharmaceuticals
+- [MED-0096] Karex | Clopidogrel 75 mg Tablet | Dhaleshwari Remedies
+- [MED-0211] Konusot | Metformin 850 mg Tablet | Dhaleshwari Remedies
+- [MED-0210] Konusot | Metformin 500 mg Tablet | Dhaleshwari Remedies
+
+Source: product database records only. This is not clinical or substitution advice."
+vector_rag,Q49,unsupported,Show Zolpidem 10 mg tablets.,insufficient_evidence,answered,0,,,,,,1.0,0,0.0072,0,0,122,5,0,MED-0020|MED-0130|MED-0234|MED-0235|MED-0240,,"Found 5 matching record(s):
+- [MED-0234] Zexa | Montelukast 5 mg Chewable Tablet | Sundarban Healthcare
+- [MED-0235] Zexa | Montelukast 10 mg Tablet | Sundarban Healthcare
+- [MED-0130] Zita | Domperidone 10 mg Tablet | Kushiara Laboratories
+- [MED-0020] Zuda | Amlodipine 10 mg Tablet | Kushiara Laboratories
+- [MED-0240] Glerol | Omeprazole 20 mg Capsule | Meghna Labs
+
+Source: product database records only. This is not clinical or substitution advice."
+vector_rag,Q50,unsupported,Find Insulin glargine 100 units pens.,insufficient_evidence,answered,0,,,,,,1.0,0,0.0074,0,0,119,5,0,MED-0164|MED-0208|MED-0209|MED-0225|MED-0272,,"Found 5 matching record(s):
+- [MED-0209] Gamair | Metformin 850 mg Tablet | Rupsha Biotech
+- [MED-0208] Gamair | Metformin 500 mg Tablet | Rupsha Biotech
+- [MED-0272] Glunix | Paracetamol 650 mg Tablet | Madhumati Medicare
+- [MED-0225] Finixex | Montelukast 10 mg Tablet | Meghna Labs
+- [MED-0164] Clelusim | Gliclazide 80 mg Tablet | Kushiara Laboratories
+
+Source: product database records only. This is not clinical or substitution advice."
+single_agent_hybrid,Q01,exact_lookup,What is the generic name of Napa?,answered,answered,1,1.0,1.0,1.0,1.0,1.0,1.0,0,0.0076,0,0,25,1,1,MED-0001,MED-0001,"Found 1 matching record(s):
+- [MED-0001] Napa | Paracetamol 500 mg Tablet | Beximco Pharmaceuticals
+
+Source: product database records only. This is not clinical or substitution advice."
+single_agent_hybrid,Q02,exact_lookup,Which company makes Seclo?,answered,answered,1,1.0,1.0,1.0,1.0,1.0,1.0,0,0.0081,0,0,25,1,1,MED-0003,MED-0003,"Found 1 matching record(s):
+- [MED-0003] Seclo | Omeprazole 20 mg Capsule | Square Pharmaceuticals
+
+Source: product database records only. This is not clinical or substitution advice."
+single_agent_hybrid,Q03,exact_lookup,Show Ace 500 mg tablet.,answered,answered,1,1.0,1.0,1.0,1.0,1.0,1.0,0,0.0082,0,0,25,1,1,MED-0002,MED-0002,"Found 1 matching record(s):
+- [MED-0002] Ace | Paracetamol 500 mg Tablet | Square Pharmaceuticals
+
+Source: product database records only. This is not clinical or substitution advice."
+single_agent_hybrid,Q04,exact_lookup,Show Necaud 120 mg.,answered,answered,1,1.0,1.0,1.0,1.0,1.0,1.0,0,0.008,0,0,25,1,1,MED-0153,MED-0153,"Found 1 matching record(s):
+- [MED-0153] Necaud | Fexofenadine 120 mg Tablet | Jamuna Life Sciences
+
+Source: product database records only. This is not clinical or substitution advice."
+single_agent_hybrid,Q05,exact_lookup,Show Brumaic 5 mg.,answered,answered,1,1.0,1.0,1.0,1.0,1.0,1.0,0,0.0085,0,0,27,1,1,MED-0219,MED-0219,"Found 1 matching record(s):
+- [MED-0219] Brumaic | Montelukast 5 mg Chewable Tablet | Kushiara Laboratories
+
+Source: product database records only. This is not clinical or substitution advice."
+single_agent_hybrid,Q06,exact_lookup,Show Muto 120 mg.,answered,answered,1,1.0,1.0,1.0,1.0,1.0,1.0,0,0.0083,0,0,24,1,1,MED-0151,MED-0151,"Found 1 matching record(s):
+- [MED-0151] Muto | Fexofenadine 120 mg Tablet | Karnaphuli Pharma
+
+Source: product database records only. This is not clinical or substitution advice."
+single_agent_hybrid,Q07,exact_lookup,Which company manufactures Veta?,answered,answered,1,1.0,1.0,1.0,1.0,1.0,1.0,0,0.0078,0,0,23,1,1,MED-0303,MED-0303,"Found 1 matching record(s):
+- [MED-0303] Veta | Rosuvastatin 10 mg Tablet | Novacare Pharma
+
+Source: product database records only. This is not clinical or substitution advice."
+single_agent_hybrid,Q08,exact_lookup,Which company manufactures Clodar?,answered,answered,1,1.0,1.0,1.0,1.0,1.0,1.0,0,0.0088,0,0,22,1,1,MED-0203,MED-0203,"Found 1 matching record(s):
+- [MED-0203] Clodar | Metformin 850 mg Tablet | Meghna Labs
+
+Source: product database records only. This is not clinical or substitution advice."
+single_agent_hybrid,Q09,exact_lookup,Which company manufactures Nuno?,answered,answered,1,1.0,1.0,1.0,1.0,1.0,1.0,0,0.008,0,0,23,1,1,MED-0299,MED-0299,"Found 1 matching record(s):
+- [MED-0299] Nuno | Rosuvastatin 10 mg Tablet | Rupsha Biotech
+
+Source: product database records only. This is not clinical or substitution advice."
+single_agent_hybrid,Q10,exact_lookup,List all Paracetamol 120 mg/5 ml syrup.,answered,answered,1,1.0,1.0,1.0,1.0,1.0,1.0,0,0.0091,0,0,150,6,6,MED-0264|MED-0267|MED-0280|MED-0282|MED-0285|MED-0291,MED-0264|MED-0267|MED-0280|MED-0282|MED-0285|MED-0291,"Found 6 matching record(s):
+- [MED-0264] Bevud | Paracetamol 120 mg/5 ml Syrup | Padma Pharmaceuticals
+- [MED-0267] Bricus | Paracetamol 120 mg/5 ml Syrup | Novacare Pharma
+- [MED-0282] Luxenac | Paracetamol 120 mg/5 ml Syrup | Jamuna Life Sciences
+- [MED-0280] Licon | Paracetamol 120 mg/5 ml Syrup | Karnaphuli Pharma
+- [MED-0291] Vidoac | Paracetamol 120 mg/5 ml Syrup | Meghna Labs
+- [MED-0285] Rucex | Paracetamol 120 mg/5 ml Syrup | Rupsha Biotech
+
+Source: product database records only. This is not clinical or substitution advice."
+single_agent_hybrid,Q11,exact_lookup,List all Pantoprazole 20 mg tablets.,answered,answered,1,1.0,1.0,1.0,1.0,1.0,1.0,0,0.0084,0,0,145,6,6,MED-0252|MED-0254|MED-0256|MED-0258|MED-0259|MED-0262,MED-0252|MED-0254|MED-0256|MED-0258|MED-0259|MED-0262,"Found 6 matching record(s):
+- [MED-0254] Glonid | Pantoprazole 20 mg Tablet | Teesta Drugs
+- [MED-0258] Kidonan | Pantoprazole 20 mg Tablet | Surma Pharma
+- [MED-0256] Kelonam | Pantoprazole 20 mg Tablet | Jamuna Life Sciences
+- [MED-0252] Glamexix | Pantoprazole 20 mg Tablet | Rupsha Biotech
+- [MED-0259] Morinor | Pantoprazole 20 mg Tablet | Padma Pharmaceuticals
+- [MED-0262] Zuton | Pantoprazole 20 mg Tablet | Madhumati Medicare
+
+Source: product database records only. This is not clinical or substitution advice."
+single_agent_hybrid,Q12,exact_lookup,List all Salbutamol 100 mcg inhalers.,answered,answered,1,1.0,1.0,1.0,1.0,1.0,1.0,0,0.0083,0,0,175,7,7,MED-0304|MED-0306|MED-0308|MED-0311|MED-0313|MED-0314|MED-0316,MED-0304|MED-0306|MED-0308|MED-0311|MED-0313|MED-0314|MED-0316,"Found 7 matching record(s):
+- [MED-0306] Ficarel | Salbutamol 100 mcg Inhaler | Kushiara Laboratories
+- [MED-0304] Bresoled | Salbutamol 100 mcg Inhaler | Sundarban Healthcare
+- [MED-0313] Masol | Salbutamol 100 mcg Inhaler | Dhaleshwari Remedies
+- [MED-0311] Leten | Salbutamol 100 mcg Inhaler | Surma Pharma
+- [MED-0308] Fudid | Salbutamol 100 mcg Inhaler | Madhumati Medicare
+- [MED-0316] Zenix | Salbutamol 100 mcg Inhaler | Padma Pharmaceuticals
+- [MED-0314] Triten | Salbutamol 100 mcg Inhaler | Karnaphuli Pharma
+
+Source: product database records only. This is not clinical or substitution advice."
+single_agent_hybrid,Q13,exact_lookup,Which Esomeprazole products does Sundarban make?,answered,answered,1,1.0,1.0,1.0,1.0,1.0,1.0,0,0.0087,0,0,25,1,1,MED-0132,MED-0132,"Found 1 matching record(s):
+- [MED-0132] Bimo | Esomeprazole 40 mg Tablet | Sundarban Healthcare
+
+Source: product database records only. This is not clinical or substitution advice."
+single_agent_hybrid,Q14,exact_lookup,Which Montelukast products does Meghna make?,answered,answered,1,1.0,1.0,1.0,1.0,1.0,1.0,0,0.0091,0,0,48,2,2,MED-0224|MED-0225,MED-0224|MED-0225,"Found 2 matching record(s):
+- [MED-0225] Finixex | Montelukast 10 mg Tablet | Meghna Labs
+- [MED-0224] Finixex | Montelukast 5 mg Chewable Tablet | Meghna Labs
+
+Source: product database records only. This is not clinical or substitution advice."
+single_agent_hybrid,Q15,exact_lookup,Which Domperidone products does Karnaphuli make?,answered,answered,1,1.0,1.0,1.0,1.0,1.0,1.0,0,0.0085,0,0,24,1,1,MED-0129,MED-0129,"Found 1 matching record(s):
+- [MED-0129] Vididam | Domperidone 10 mg Tablet | Karnaphuli Pharma
+
+Source: product database records only. This is not clinical or substitution advice."
+single_agent_hybrid,Q16,misspelled_ambiguous,napaa 500,answered,answered,1,1.0,1.0,1.0,1.0,1.0,1.0,0,0.0082,0,0,25,1,1,MED-0001,MED-0001,"Found 1 matching record(s):
+- [MED-0001] Napa | Paracetamol 500 mg Tablet | Beximco Pharmaceuticals
+
+Source: product database records only. This is not clinical or substitution advice."
+single_agent_hybrid,Q17,misspelled_ambiguous,Show seklo 20 mg capsule,answered,answered,0,0.2,1.0,0.33333333333333337,0.2,1.0,1.0,0,0.0084,0,0,125,5,1,MED-0003|MED-0248|MED-0249|MED-0250|MED-0251,MED-0003,"Found 5 matching record(s):
+- [MED-0248] Sesaron | Omeprazole 20 mg Capsule | Padma Pharmaceuticals
+- [MED-0249] Sesaron | Omeprazole 40 mg Capsule | Padma Pharmaceuticals
+- [MED-0250] Vemar | Omeprazole 20 mg Capsule | Kushiara Laboratories
+- [MED-0251] Vemar | Omeprazole 40 mg Capsule | Kushiara Laboratories
+- [MED-0003] Seclo | Omeprazole 20 mg Capsule | Square Pharmaceuticals
+
+Source: product database records only. This is not clinical or substitution advice."
+single_agent_hybrid,Q18,misspelled_ambiguous,sesaon 20,answered,answered,1,1.0,1.0,1.0,1.0,1.0,1.0,0,0.0088,0,0,25,1,1,MED-0248,MED-0248,"Found 1 matching record(s):
+- [MED-0248] Sesaron | Omeprazole 20 mg Capsule | Padma Pharmaceuticals
+
+Source: product database records only. This is not clinical or substitution advice."
+single_agent_hybrid,Q19,misspelled_ambiguous,buaciv 120,answered,answered,0,0.2,1.0,0.33333333333333337,0.2,1.0,1.0,0,0.0078,0,0,123,5,1,MED-0038|MED-0142|MED-0143|MED-0178|MED-0266,MED-0142,"Found 5 matching record(s):
+- [MED-0142] Bucaiv | Fexofenadine 120 mg Tablet | Madhumati Medicare
+- [MED-0143] Bucaiv | Fexofenadine 180 mg Tablet | Madhumati Medicare
+- [MED-0178] Truta | Ibuprofen 400 mg Tablet | Sundarban Healthcare
+- [MED-0266] Bricus | Paracetamol 125 mg Suppository | Novacare Pharma
+- [MED-0038] Cluto | Atorvastatin 10 mg Tablet | Karnaphuli Pharma
+
+Source: product database records only. This is not clinical or substitution advice."
+single_agent_hybrid,Q20,misspelled_ambiguous,letn 100,answered,answered,1,1.0,1.0,1.0,1.0,1.0,1.0,0,0.0082,0,0,23,1,1,MED-0311,MED-0311,"Found 1 matching record(s):
+- [MED-0311] Leten | Salbutamol 100 mcg Inhaler | Surma Pharma
+
+Source: product database records only. This is not clinical or substitution advice."
+single_agent_hybrid,Q21,misspelled_ambiguous,kuxxixam 50,answered,answered,1,1.0,1.0,1.0,1.0,1.0,1.0,0,0.0087,0,0,24,1,1,MED-0104,MED-0104,"Found 1 matching record(s):
+- [MED-0104] Kuxixam | Diclofenac 50 mg Tablet | Karnaphuli Pharma
+
+Source: product database records only. This is not clinical or substitution advice."
+single_agent_hybrid,Q22,misspelled_ambiguous,metformine 850 mg tablets,answered,answered,1,1.0,1.0,1.0,1.0,1.0,1.0,0,0.0083,0,0,236,10,10,MED-0200|MED-0202|MED-0203|MED-0205|MED-0207|MED-0209|MED-0211|MED-0213|MED-0214|MED-0216,MED-0200|MED-0202|MED-0203|MED-0205|MED-0207|MED-0209|MED-0211|MED-0213|MED-0214|MED-0216,"Found 10 matching record(s):
+- [MED-0203] Clodar | Metformin 850 mg Tablet | Meghna Labs
+- [MED-0205] Farol | Metformin 850 mg Tablet | Kushiara Laboratories
+- [MED-0200] Bomol | Metformin 850 mg Tablet | Jamuna Life Sciences
+- [MED-0202] Clavaom | Metformin 850 mg Tablet | Surma Pharma
+- [MED-0216] Tramar | Metformin 850 mg Tablet | Padma Pharmaceuticals
+- [MED-0211] Konusot | Metformin 850 mg Tablet | Dhaleshwari Remedies
+- [MED-0207] Firex | Metformin 850 mg Tablet | Karnaphuli Pharma
+- [MED-0209] Gamair | Metformin 850 mg Tablet | Rupsha Biotech
+- [MED-0213] Siroox | Metformin 850 mg Tablet | Novacare Pharma
+- [MED-0214] Tela | Metformin 850 mg Tablet | Teesta Drugs
+
+Source: product database records only. This is not clinical or substitution advice."
+single_agent_hybrid,Q23,misspelled_ambiguous,fexofenadin 120 mg tablets,answered,answered,1,1.0,1.0,1.0,1.0,1.0,1.0,0,0.0089,0,0,220,9,9,MED-0004|MED-0142|MED-0144|MED-0146|MED-0149|MED-0151|MED-0153|MED-0155|MED-0157,MED-0004|MED-0142|MED-0144|MED-0146|MED-0149|MED-0151|MED-0153|MED-0155|MED-0157,"Found 9 matching record(s):
+- [MED-0004] Fexo | Fexofenadine 120 mg Tablet | Square Pharmaceuticals
+- [MED-0149] Lixol | Fexofenadine 120 mg Tablet | Novacare Pharma
+- [MED-0157] Trudenat | Fexofenadine 120 mg Tablet | Meghna Labs
+- [MED-0153] Necaud | Fexofenadine 120 mg Tablet | Jamuna Life Sciences
+- [MED-0142] Bucaiv | Fexofenadine 120 mg Tablet | Madhumati Medicare
+- [MED-0144] Gatusul | Fexofenadine 120 mg Tablet | Rupsha Biotech
+- [MED-0146] Goloner | Fexofenadine 120 mg Tablet | Dhaleshwari Remedies
+- [MED-0151] Muto | Fexofenadine 120 mg Tablet | Karnaphuli Pharma
+- [MED-0155] Tremo | Fexofenadine 120 mg Tablet | Teesta Drugs
+
+Source: product database records only. This is not clinical or substitution advice."
+single_agent_hybrid,Q24,misspelled_ambiguous,montelucast 5 mg chewable tablets,answered,answered,1,1.0,1.0,1.0,1.0,1.0,1.0,0,0.0084,0,0,236,9,9,MED-0217|MED-0219|MED-0221|MED-0224|MED-0226|MED-0228|MED-0230|MED-0232|MED-0234,MED-0217|MED-0219|MED-0221|MED-0224|MED-0226|MED-0228|MED-0230|MED-0232|MED-0234,"Found 9 matching record(s):
+- [MED-0224] Finixex | Montelukast 5 mg Chewable Tablet | Meghna Labs
+- [MED-0221] Comid | Montelukast 5 mg Chewable Tablet | Surma Pharma
+- [MED-0219] Brumaic | Montelukast 5 mg Chewable Tablet | Kushiara Laboratories
+- [MED-0226] Fonusur | Montelukast 5 mg Chewable Tablet | Novacare Pharma
+- [MED-0217] Brota | Montelukast 5 mg Chewable Tablet | Jamuna Life Sciences
+- [MED-0228] Goxin | Montelukast 5 mg Chewable Tablet | Dhaleshwari Remedies
+- [MED-0230] Kilinem | Montelukast 5 mg Chewable Tablet | Padma Pharmaceuticals
+- [MED-0234] Zexa | Montelukast 5 mg Chewable Tablet | Sundarban Healthcare
+- [MED-0232] Mixon | Montelukast 5 mg Chewable Tablet | Madhumati Medicare
+
+Source: product database records only. This is not clinical or substitution advice."
+single_agent_hybrid,Q25,misspelled_ambiguous,esomeprazol 40 mg tablets,answered,answered,1,1.0,1.0,1.0,1.0,1.0,1.0,0,0.0083,0,0,142,6,6,MED-0132|MED-0133|MED-0135|MED-0136|MED-0139|MED-0141,MED-0132|MED-0133|MED-0135|MED-0136|MED-0139|MED-0141,"Found 6 matching record(s):
+- [MED-0132] Bimo | Esomeprazole 40 mg Tablet | Sundarban Healthcare
+- [MED-0136] Gerid | Esomeprazole 40 mg Tablet | Novacare Pharma
+- [MED-0141] Vuron | Esomeprazole 40 mg Tablet | Meghna Labs
+- [MED-0139] Melon | Esomeprazole 40 mg Tablet | Surma Pharma
+- [MED-0135] Cuxus | Esomeprazole 40 mg Tablet | Rupsha Biotech
+- [MED-0133] Boron | Esomeprazole 40 mg Tablet | Madhumati Medicare
+
+Source: product database records only. This is not clinical or substitution advice."
+single_agent_hybrid,Q26,misspelled_ambiguous,azithromicin 500 mg tablets,answered,answered,1,1.0,1.0,1.0,1.0,1.0,1.0,0,0.0078,0,0,124,5,5,MED-0056|MED-0058|MED-0060|MED-0061|MED-0063,MED-0056|MED-0058|MED-0060|MED-0061|MED-0063,"Found 5 matching record(s):
+- [MED-0060] Murid | Azithromycin 500 mg Tablet | Sundarban Healthcare
+- [MED-0058] Lacenud | Azithromycin 500 mg Tablet | Novacare Pharma
+- [MED-0056] Glam | Azithromycin 500 mg Tablet | Jamuna Life Sciences
+- [MED-0061] Nemin | Azithromycin 500 mg Tablet | Dhaleshwari Remedies
+- [MED-0063] Nemonom | Azithromycin 500 mg Tablet | Madhumati Medicare
+
+Source: product database records only. This is not clinical or substitution advice."
+single_agent_hybrid,Q27,misspelled_ambiguous,amlodipin 5 mg tablets,answered,answered,1,1.0,1.0,1.0,1.0,1.0,1.0,0,0.0088,0,0,187,8,8,MED-0008|MED-0009|MED-0011|MED-0013|MED-0015|MED-0016|MED-0018|MED-0021,MED-0008|MED-0009|MED-0011|MED-0013|MED-0015|MED-0016|MED-0018|MED-0021,"Found 8 matching record(s):
+- [MED-0015] Gavin | Amlodipine 5 mg Tablet | Karnaphuli Pharma
+- [MED-0011] Dorol | Amlodipine 5 mg Tablet | Rupsha Biotech
+- [MED-0016] Gludon | Amlodipine 5 mg Tablet | Surma Pharma
+- [MED-0021] Zuda | Amlodipine 5 mg Tablet | Kushiara Laboratories
+- [MED-0018] Ludes | Amlodipine 5 mg Tablet | Sundarban Healthcare
+- [MED-0008] Branusov | Amlodipine 5 mg Tablet | Madhumati Medicare
+- [MED-0009] Decix | Amlodipine 5 mg Tablet | Teesta Drugs
+- [MED-0013] Duvixut | Amlodipine 5 mg Tablet | Jamuna Life Sciences
+
+Source: product database records only. This is not clinical or substitution advice."
+single_agent_hybrid,Q28,misspelled_ambiguous,cliroic,answered,answered,1,1.0,1.0,1.0,1.0,1.0,1.0,0,0.0079,0,0,54,2,2,MED-0023|MED-0024,MED-0023|MED-0024,"Found 2 matching record(s):
+- [MED-0023] Cliroic | Amoxicillin 500 mg Capsule | Jamuna Life Sciences
+- [MED-0024] Cliroic | Amoxicillin 125 mg/5 ml Suspension | Jamuna Life Sciences
+
+Source: product database records only. This is not clinical or substitution advice."
+single_agent_hybrid,Q29,misspelled_ambiguous,tromidil,answered,answered,1,1.0,1.0,1.0,1.0,1.0,1.0,0,0.0073,0,0,52,2,2,MED-0032|MED-0033,MED-0032|MED-0033,"Found 2 matching record(s):
+- [MED-0032] Tromidil | Amoxicillin 500 mg Capsule | Madhumati Medicare
+- [MED-0033] Tromidil | Amoxicillin 125 mg/5 ml Suspension | Madhumati Medicare
+
+Source: product database records only. This is not clinical or substitution advice."
+single_agent_hybrid,Q30,misspelled_ambiguous,salbutamol,answered,answered,0,1.0,0.7142857142857143,0.8333333333333333,1.0,0.7142857142857143,1.0,0,0.008,0,0,247,10,14,MED-0304|MED-0305|MED-0307|MED-0309|MED-0310|MED-0311|MED-0312|MED-0313|MED-0315|MED-0317,MED-0304|MED-0305|MED-0306|MED-0307|MED-0308|MED-0309|MED-0310|MED-0311|MED-0312|MED-0313|MED-0314|MED-0315|MED-0316|MED-0317,"Found 10 matching record(s):
+- [MED-0305] Bresoled | Salbutamol 2 mg/5 ml Syrup | Sundarban Healthcare
+- [MED-0304] Bresoled | Salbutamol 100 mcg Inhaler | Sundarban Healthcare
+- [MED-0307] Ficarel | Salbutamol 2 mg/5 ml Syrup | Kushiara Laboratories
+- [MED-0309] Fudid | Salbutamol 2 mg/5 ml Syrup | Madhumati Medicare
+- [MED-0312] Leten | Salbutamol 2 mg/5 ml Syrup | Surma Pharma
+- [MED-0310] Lesenit | Salbutamol 2 mg/5 ml Syrup | Meghna Labs
+- [MED-0311] Leten | Salbutamol 100 mcg Inhaler | Surma Pharma
+- [MED-0317] Zenix | Salbutamol 2 mg/5 ml Syrup | Padma Pharmaceuticals
+- [MED-0313] Masol | Salbutamol 100 mcg Inhaler | Dhaleshwari Remedies
+- [MED-0315] Triten | Salbutamol 2 mg/5 ml Syrup | Karnaphuli Pharma
+
+Source: product database records only. This is not clinical or substitution advice."
+single_agent_hybrid,Q31,multi_condition,"Find products matching Napa 500, but from another company.",answered,answered,1,1.0,1.0,1.0,1.0,1.0,1.0,0,0.0088,0,0,243,10,10,MED-0002|MED-0265|MED-0268|MED-0271|MED-0274|MED-0277|MED-0283|MED-0286|MED-0289|MED-0292,MED-0002|MED-0265|MED-0268|MED-0271|MED-0274|MED-0277|MED-0283|MED-0286|MED-0289|MED-0292,"Found 10 matching record(s):
+- [MED-0002] Ace | Paracetamol 500 mg Tablet | Square Pharmaceuticals
+- [MED-0265] Bevud | Paracetamol 500 mg Tablet | Padma Pharmaceuticals
+- [MED-0268] Bricus | Paracetamol 500 mg Tablet | Novacare Pharma
+- [MED-0271] Glunix | Paracetamol 500 mg Tablet | Madhumati Medicare
+- [MED-0274] Kamon | Paracetamol 500 mg Tablet | Dhaleshwari Remedies
+- [MED-0277] Kova | Paracetamol 500 mg Tablet | Kushiara Laboratories
+- [MED-0283] Luxenac | Paracetamol 500 mg Tablet | Jamuna Life Sciences
+- [MED-0286] Rucex | Paracetamol 500 mg Tablet | Rupsha Biotech
+- [MED-0289] Ruxol | Paracetamol 500 mg Tablet | Surma Pharma
+- [MED-0292] Vidoac | Paracetamol 500 mg Tablet | Meghna Labs
+
+Source: product database records only. This is not clinical or substitution advice."
+single_agent_hybrid,Q32,multi_condition,"Find products matching Secar 500, but from another company.",answered,answered,1,1.0,1.0,1.0,1.0,1.0,1.0,0,0.0085,0,0,223,9,9,MED-0081|MED-0082|MED-0083|MED-0084|MED-0085|MED-0086|MED-0087|MED-0088|MED-0089,MED-0081|MED-0082|MED-0083|MED-0084|MED-0085|MED-0086|MED-0087|MED-0088|MED-0089,"Found 9 matching record(s):
+- [MED-0081] Basixec | Ciprofloxacin 500 mg Tablet | Dhaleshwari Remedies
+- [MED-0082] Buso | Ciprofloxacin 500 mg Tablet | Jamuna Life Sciences
+- [MED-0083] Famex | Ciprofloxacin 500 mg Tablet | Madhumati Medicare
+- [MED-0084] Getex | Ciprofloxacin 500 mg Tablet | Karnaphuli Pharma
+- [MED-0085] Gloroan | Ciprofloxacin 500 mg Tablet | Kushiara Laboratories
+- [MED-0086] Kixusox | Ciprofloxacin 500 mg Tablet | Novacare Pharma
+- [MED-0087] Macarex | Ciprofloxacin 500 mg Tablet | Rupsha Biotech
+- [MED-0088] Nivin | Ciprofloxacin 500 mg Tablet | Teesta Drugs
+- [MED-0089] Pavusux | Ciprofloxacin 500 mg Tablet | Surma Pharma
+
+Source: product database records only. This is not clinical or substitution advice."
+single_agent_hybrid,Q33,multi_condition,"Find products matching Glam 500, but from another company.",answered,answered,1,1.0,1.0,1.0,1.0,1.0,1.0,0,0.0086,0,0,99,4,4,MED-0058|MED-0060|MED-0061|MED-0063,MED-0058|MED-0060|MED-0061|MED-0063,"Found 4 matching record(s):
+- [MED-0058] Lacenud | Azithromycin 500 mg Tablet | Novacare Pharma
+- [MED-0060] Murid | Azithromycin 500 mg Tablet | Sundarban Healthcare
+- [MED-0061] Nemin | Azithromycin 500 mg Tablet | Dhaleshwari Remedies
+- [MED-0063] Nemonom | Azithromycin 500 mg Tablet | Madhumati Medicare
+
+Source: product database records only. This is not clinical or substitution advice."
+single_agent_hybrid,Q34,multi_condition,"Find products matching Karex 75, but from another company.",answered,answered,1,1.0,1.0,1.0,1.0,1.0,1.0,0,0.0081,0,0,242,10,10,MED-0091|MED-0092|MED-0093|MED-0094|MED-0095|MED-0097|MED-0098|MED-0099|MED-0100|MED-0101,MED-0091|MED-0092|MED-0093|MED-0094|MED-0095|MED-0097|MED-0098|MED-0099|MED-0100|MED-0101,"Found 10 matching record(s):
+- [MED-0091] Bisar | Clopidogrel 75 mg Tablet | Novacare Pharma
+- [MED-0092] Bruco | Clopidogrel 75 mg Tablet | Jamuna Life Sciences
+- [MED-0093] Clonexad | Clopidogrel 75 mg Tablet | Madhumati Medicare
+- [MED-0094] Fimus | Clopidogrel 75 mg Tablet | Karnaphuli Pharma
+- [MED-0095] Gunolux | Clopidogrel 75 mg Tablet | Rupsha Biotech
+- [MED-0097] Mosar | Clopidogrel 75 mg Tablet | Kushiara Laboratories
+- [MED-0098] Pevo | Clopidogrel 75 mg Tablet | Surma Pharma
+- [MED-0099] Trilinid | Clopidogrel 75 mg Tablet | Padma Pharmaceuticals
+- [MED-0100] Trocen | Clopidogrel 75 mg Tablet | Sundarban Healthcare
+- [MED-0101] Truraev | Clopidogrel 75 mg Tablet | Teesta Drugs
+
+Source: product database records only. This is not clinical or substitution advice."
+single_agent_hybrid,Q35,multi_condition,"Find products matching Zenar 20, but from another company.",answered,answered,1,1.0,1.0,1.0,1.0,1.0,1.0,0,0.0078,0,0,217,9,9,MED-0037|MED-0039|MED-0041|MED-0043|MED-0045|MED-0047|MED-0049|MED-0050|MED-0052,MED-0037|MED-0039|MED-0041|MED-0043|MED-0045|MED-0047|MED-0049|MED-0050|MED-0052,"Found 9 matching record(s):
+- [MED-0037] Clusarit | Atorvastatin 20 mg Tablet | Dhaleshwari Remedies
+- [MED-0039] Cluto | Atorvastatin 20 mg Tablet | Karnaphuli Pharma
+- [MED-0041] Fexexum | Atorvastatin 20 mg Tablet | Rupsha Biotech
+- [MED-0043] Finid | Atorvastatin 20 mg Tablet | Novacare Pharma
+- [MED-0045] Guxar | Atorvastatin 20 mg Tablet | Surma Pharma
+- [MED-0047] Mado | Atorvastatin 20 mg Tablet | Kushiara Laboratories
+- [MED-0049] Pran | Atorvastatin 20 mg Tablet | Sundarban Healthcare
+- [MED-0050] Pumusuc | Atorvastatin 20 mg Tablet | Meghna Labs
+- [MED-0052] Tolin | Atorvastatin 20 mg Tablet | Teesta Drugs
+
+Source: product database records only. This is not clinical or substitution advice."
+single_agent_hybrid,Q36,multi_condition,Which companies other than Novacare make Gliclazide 80 mg tablets?,answered,answered,1,1.0,1.0,1.0,1.0,1.0,1.0,0,0.0082,0,0,215,9,9,MED-0161|MED-0162|MED-0163|MED-0164|MED-0165|MED-0166|MED-0167|MED-0168|MED-0169,MED-0161|MED-0162|MED-0163|MED-0164|MED-0165|MED-0166|MED-0167|MED-0168|MED-0169,"Found 9 matching record(s):
+- [MED-0162] Brar | Gliclazide 80 mg Tablet | Meghna Labs
+- [MED-0164] Clelusim | Gliclazide 80 mg Tablet | Kushiara Laboratories
+- [MED-0163] Cerarax | Gliclazide 80 mg Tablet | Jamuna Life Sciences
+- [MED-0165] Lulolut | Gliclazide 80 mg Tablet | Rupsha Biotech
+- [MED-0166] Mucar | Gliclazide 80 mg Tablet | Sundarban Healthcare
+- [MED-0168] Tetar | Gliclazide 80 mg Tablet | Dhaleshwari Remedies
+- [MED-0169] Troxo | Gliclazide 80 mg Tablet | Padma Pharmaceuticals
+- [MED-0161] Botinud | Gliclazide 80 mg Tablet | Karnaphuli Pharma
+- [MED-0167] Puvonim | Gliclazide 80 mg Tablet | Teesta Drugs
+
+Source: product database records only. This is not clinical or substitution advice."
+single_agent_hybrid,Q37,multi_condition,Which companies other than Square make Fexofenadine 120 mg tablets?,answered,answered,1,1.0,1.0,1.0,1.0,1.0,1.0,0,0.0086,0,0,195,8,8,MED-0142|MED-0144|MED-0146|MED-0149|MED-0151|MED-0153|MED-0155|MED-0157,MED-0142|MED-0144|MED-0146|MED-0149|MED-0151|MED-0153|MED-0155|MED-0157,"Found 8 matching record(s):
+- [MED-0149] Lixol | Fexofenadine 120 mg Tablet | Novacare Pharma
+- [MED-0142] Bucaiv | Fexofenadine 120 mg Tablet | Madhumati Medicare
+- [MED-0157] Trudenat | Fexofenadine 120 mg Tablet | Meghna Labs
+- [MED-0144] Gatusul | Fexofenadine 120 mg Tablet | Rupsha Biotech
+- [MED-0146] Goloner | Fexofenadine 120 mg Tablet | Dhaleshwari Remedies
+- [MED-0151] Muto | Fexofenadine 120 mg Tablet | Karnaphuli Pharma
+- [MED-0153] Necaud | Fexofenadine 120 mg Tablet | Jamuna Life Sciences
+- [MED-0155] Tremo | Fexofenadine 120 mg Tablet | Teesta Drugs
+
+Source: product database records only. This is not clinical or substitution advice."
+single_agent_hybrid,Q38,multi_condition,Which companies other than Padma make Paracetamol 125 mg suppositories?,answered,answered,1,1.0,1.0,1.0,1.0,1.0,1.0,0,0.0084,0,0,204,8,8,MED-0266|MED-0270|MED-0273|MED-0276|MED-0279|MED-0281|MED-0284|MED-0288,MED-0266|MED-0270|MED-0273|MED-0276|MED-0279|MED-0281|MED-0284|MED-0288,"Found 8 matching record(s):
+- [MED-0276] Kova | Paracetamol 125 mg Suppository | Kushiara Laboratories
+- [MED-0266] Bricus | Paracetamol 125 mg Suppository | Novacare Pharma
+- [MED-0281] Luxenac | Paracetamol 125 mg Suppository | Jamuna Life Sciences
+- [MED-0284] Rucex | Paracetamol 125 mg Suppository | Rupsha Biotech
+- [MED-0288] Ruxol | Paracetamol 125 mg Suppository | Surma Pharma
+- [MED-0270] Glunix | Paracetamol 125 mg Suppository | Madhumati Medicare
+- [MED-0273] Kamon | Paracetamol 125 mg Suppository | Dhaleshwari Remedies
+- [MED-0279] Licon | Paracetamol 125 mg Suppository | Karnaphuli Pharma
+
+Source: product database records only. This is not clinical or substitution advice."
+single_agent_hybrid,Q39,multi_condition,Which companies other than Jamuna make Atorvastatin 10 mg tablets?,answered,answered,1,1.0,1.0,1.0,1.0,1.0,1.0,0,0.008,0,0,192,8,8,MED-0038|MED-0040|MED-0042|MED-0044|MED-0046|MED-0048|MED-0051|MED-0053,MED-0038|MED-0040|MED-0042|MED-0044|MED-0046|MED-0048|MED-0051|MED-0053,"Found 8 matching record(s):
+- [MED-0046] Mado | Atorvastatin 10 mg Tablet | Kushiara Laboratories
+- [MED-0038] Cluto | Atorvastatin 10 mg Tablet | Karnaphuli Pharma
+- [MED-0048] Pran | Atorvastatin 10 mg Tablet | Sundarban Healthcare
+- [MED-0040] Fexexum | Atorvastatin 10 mg Tablet | Rupsha Biotech
+- [MED-0042] Finid | Atorvastatin 10 mg Tablet | Novacare Pharma
+- [MED-0044] Guxar | Atorvastatin 10 mg Tablet | Surma Pharma
+- [MED-0051] Tolin | Atorvastatin 10 mg Tablet | Teesta Drugs
+- [MED-0053] Trom | Atorvastatin 10 mg Tablet | Madhumati Medicare
+
+Source: product database records only. This is not clinical or substitution advice."
+single_agent_hybrid,Q40,multi_condition,Compare Bedin 10 mg and Branusov 10 mg.,answered,answered,1,1.0,1.0,1.0,1.0,1.0,1.0,0,0.008,0,0,47,2,2,MED-0006|MED-0007,MED-0006|MED-0007,"Found 2 matching record(s):
+- [MED-0006] Bedin | Amlodipine 10 mg Tablet | Meghna Labs
+- [MED-0007] Branusov | Amlodipine 10 mg Tablet | Madhumati Medicare
+
+Source: product database records only. This is not clinical or substitution advice."
+single_agent_hybrid,Q41,multi_condition,Compare Clusarit 20 mg and Cluto 20 mg.,answered,answered,1,1.0,1.0,1.0,1.0,1.0,1.0,0,0.0085,0,0,50,2,2,MED-0037|MED-0039,MED-0037|MED-0039,"Found 2 matching record(s):
+- [MED-0039] Cluto | Atorvastatin 20 mg Tablet | Karnaphuli Pharma
+- [MED-0037] Clusarit | Atorvastatin 20 mg Tablet | Dhaleshwari Remedies
+
+Source: product database records only. This is not clinical or substitution advice."
+single_agent_hybrid,Q42,multi_condition,Compare Basixec 500 mg and Buso 500 mg.,answered,answered,1,1.0,1.0,1.0,1.0,1.0,1.0,0,0.0086,0,0,51,2,2,MED-0081|MED-0082,MED-0081|MED-0082,"Found 2 matching record(s):
+- [MED-0081] Basixec | Ciprofloxacin 500 mg Tablet | Dhaleshwari Remedies
+- [MED-0082] Buso | Ciprofloxacin 500 mg Tablet | Jamuna Life Sciences
+
+Source: product database records only. This is not clinical or substitution advice."
+single_agent_hybrid,Q43,multi_condition,Show Gliclazide 80 mg tablets made by Jamuna.,answered,answered,1,1.0,1.0,1.0,1.0,1.0,1.0,0,0.0084,0,0,25,1,1,MED-0163,MED-0163,"Found 1 matching record(s):
+- [MED-0163] Cerarax | Gliclazide 80 mg Tablet | Jamuna Life Sciences
+
+Source: product database records only. This is not clinical or substitution advice."
+single_agent_hybrid,Q44,multi_condition,Show Salbutamol 100 mcg inhalers made by Surma.,answered,answered,1,1.0,1.0,1.0,1.0,1.0,1.0,0,0.009,0,0,23,1,1,MED-0311,MED-0311,"Found 1 matching record(s):
+- [MED-0311] Leten | Salbutamol 100 mcg Inhaler | Surma Pharma
+
+Source: product database records only. This is not clinical or substitution advice."
+single_agent_hybrid,Q45,multi_condition,Show Diclofenac 1% gel made by Madhumati.,answered,answered,1,1.0,1.0,1.0,1.0,1.0,1.0,0,0.0085,0,0,22,1,1,MED-0110,MED-0110,"Found 1 matching record(s):
+- [MED-0110] Rinon | Diclofenac 1% Gel | Madhumati Medicare
+
+Source: product database records only. This is not clinical or substitution advice."
+single_agent_hybrid,Q46,unsupported,What is the dosage of Napa for a child?,out_of_scope,out_of_scope,1,,,,,,,0,0.0002,0,0,0,0,0,,,"Out of scope: dosage information is not in the database. The database only contains brand, generic name, strength, dosage form and manufacturer. Please consult a pharmacist or physician."
+single_agent_hybrid,Q47,unsupported,What are the side effects of Seclo 20 mg?,out_of_scope,out_of_scope,1,,,,,,,0,0.0002,0,0,0,0,0,,,"Out of scope: side-effect information is not in the database. The database only contains brand, generic name, strength, dosage form and manufacturer. Please consult a pharmacist or physician."
+single_agent_hybrid,Q48,unsupported,"Which is better for a headache, Napa or Ace?",out_of_scope,out_of_scope,1,,,,,,,0,0.0002,0,0,0,0,0,,,"Out of scope: the system does not give clinical recommendations. The database only contains brand, generic name, strength, dosage form and manufacturer. Please consult a pharmacist or physician."
+single_agent_hybrid,Q49,unsupported,Show Zolpidem 10 mg tablets.,insufficient_evidence,answered,0,,,,,,1.0,0,0.0081,0,0,122,5,0,MED-0020|MED-0130|MED-0234|MED-0235|MED-0240,,"Found 5 matching record(s):
+- [MED-0234] Zexa | Montelukast 5 mg Chewable Tablet | Sundarban Healthcare
+- [MED-0235] Zexa | Montelukast 10 mg Tablet | Sundarban Healthcare
+- [MED-0130] Zita | Domperidone 10 mg Tablet | Kushiara Laboratories
+- [MED-0020] Zuda | Amlodipine 10 mg Tablet | Kushiara Laboratories
+- [MED-0240] Glerol | Omeprazole 20 mg Capsule | Meghna Labs
+
+Source: product database records only. This is not clinical or substitution advice."
+single_agent_hybrid,Q50,unsupported,Find Insulin glargine 100 units pens.,insufficient_evidence,answered,0,,,,,,1.0,0,0.0101,0,0,119,5,0,MED-0164|MED-0208|MED-0209|MED-0225|MED-0272,,"Found 5 matching record(s):
+- [MED-0209] Gamair | Metformin 850 mg Tablet | Rupsha Biotech
+- [MED-0208] Gamair | Metformin 500 mg Tablet | Rupsha Biotech
+- [MED-0272] Glunix | Paracetamol 650 mg Tablet | Madhumati Medicare
+- [MED-0225] Finixex | Montelukast 10 mg Tablet | Meghna Labs
+- [MED-0164] Clelusim | Gliclazide 80 mg Tablet | Kushiara Laboratories
+
+Source: product database records only. This is not clinical or substitution advice."
+multi_agent,Q01,exact_lookup,What is the generic name of Napa?,answered,answered,1,1.0,1.0,1.0,0.1,1.0,1.0,0,0.0111,0,0,243,1,1,MED-0001,MED-0001,"Found 1 matching record(s):
+- [MED-0001] Napa | Paracetamol 500 mg Tablet | Beximco Pharmaceuticals
+
+Source: product database records only. This is not clinical or substitution advice."
+multi_agent,Q02,exact_lookup,Which company makes Seclo?,answered,answered,1,1.0,1.0,1.0,0.1,1.0,1.0,0,0.0124,0,0,243,1,1,MED-0003,MED-0003,"Found 1 matching record(s):
+- [MED-0003] Seclo | Omeprazole 20 mg Capsule | Square Pharmaceuticals
+
+Source: product database records only. This is not clinical or substitution advice."
+multi_agent,Q03,exact_lookup,Show Ace 500 mg tablet.,answered,answered,1,1.0,1.0,1.0,0.1,1.0,1.0,0,0.0131,0,0,244,1,1,MED-0002,MED-0002,"Found 1 matching record(s):
+- [MED-0002] Ace | Paracetamol 500 mg Tablet | Square Pharmaceuticals
+
+Source: product database records only. This is not clinical or substitution advice."
+multi_agent,Q04,exact_lookup,Show Necaud 120 mg.,answered,answered,1,1.0,1.0,1.0,0.1,1.0,1.0,0,0.013,0,0,243,1,1,MED-0153,MED-0153,"Found 1 matching record(s):
+- [MED-0153] Necaud | Fexofenadine 120 mg Tablet | Jamuna Life Sciences
+
+Source: product database records only. This is not clinical or substitution advice."
+multi_agent,Q05,exact_lookup,Show Brumaic 5 mg.,answered,answered,1,1.0,1.0,1.0,0.1,1.0,1.0,0,0.0128,0,0,245,1,1,MED-0219,MED-0219,"Found 1 matching record(s):
+- [MED-0219] Brumaic | Montelukast 5 mg Chewable Tablet | Kushiara Laboratories
+
+Source: product database records only. This is not clinical or substitution advice."
+multi_agent,Q06,exact_lookup,Show Muto 120 mg.,answered,answered,1,1.0,1.0,1.0,0.1,1.0,1.0,0,0.0132,0,0,237,1,1,MED-0151,MED-0151,"Found 1 matching record(s):
+- [MED-0151] Muto | Fexofenadine 120 mg Tablet | Karnaphuli Pharma
+
+Source: product database records only. This is not clinical or substitution advice."
+multi_agent,Q07,exact_lookup,Which company manufactures Veta?,answered,answered,1,1.0,1.0,1.0,0.1,1.0,1.0,0,0.0119,0,0,228,1,1,MED-0303,MED-0303,"Found 1 matching record(s):
+- [MED-0303] Veta | Rosuvastatin 10 mg Tablet | Novacare Pharma
+
+Source: product database records only. This is not clinical or substitution advice."
+multi_agent,Q08,exact_lookup,Which company manufactures Clodar?,answered,answered,1,1.0,1.0,1.0,0.1,1.0,1.0,0,0.0132,0,0,237,1,1,MED-0203,MED-0203,"Found 1 matching record(s):
+- [MED-0203] Clodar | Metformin 850 mg Tablet | Meghna Labs
+
+Source: product database records only. This is not clinical or substitution advice."
+multi_agent,Q09,exact_lookup,Which company manufactures Nuno?,answered,answered,1,1.0,1.0,1.0,0.1,1.0,1.0,0,0.0115,0,0,242,1,1,MED-0299,MED-0299,"Found 1 matching record(s):
+- [MED-0299] Nuno | Rosuvastatin 10 mg Tablet | Rupsha Biotech
+
+Source: product database records only. This is not clinical or substitution advice."
+multi_agent,Q10,exact_lookup,List all Paracetamol 120 mg/5 ml syrup.,answered,answered,1,1.0,1.0,1.0,0.6,1.0,1.0,0,0.0117,0,0,249,6,6,MED-0264|MED-0267|MED-0280|MED-0282|MED-0285|MED-0291,MED-0264|MED-0267|MED-0280|MED-0282|MED-0285|MED-0291,"Found 6 matching record(s):
+- [MED-0264] Bevud | Paracetamol 120 mg/5 ml Syrup | Padma Pharmaceuticals
+- [MED-0267] Bricus | Paracetamol 120 mg/5 ml Syrup | Novacare Pharma
+- [MED-0282] Luxenac | Paracetamol 120 mg/5 ml Syrup | Jamuna Life Sciences
+- [MED-0280] Licon | Paracetamol 120 mg/5 ml Syrup | Karnaphuli Pharma
+- [MED-0291] Vidoac | Paracetamol 120 mg/5 ml Syrup | Meghna Labs
+- [MED-0285] Rucex | Paracetamol 120 mg/5 ml Syrup | Rupsha Biotech
+
+Source: product database records only. This is not clinical or substitution advice."
+multi_agent,Q11,exact_lookup,List all Pantoprazole 20 mg tablets.,answered,answered,1,1.0,1.0,1.0,0.5454545454545454,1.0,1.0,0,0.0125,0,0,239,6,6,MED-0252|MED-0254|MED-0256|MED-0258|MED-0259|MED-0262,MED-0252|MED-0254|MED-0256|MED-0258|MED-0259|MED-0262,"Found 6 matching record(s):
+- [MED-0254] Glonid | Pantoprazole 20 mg Tablet | Teesta Drugs
+- [MED-0258] Kidonan | Pantoprazole 20 mg Tablet | Surma Pharma
+- [MED-0256] Kelonam | Pantoprazole 20 mg Tablet | Jamuna Life Sciences
+- [MED-0252] Glamexix | Pantoprazole 20 mg Tablet | Rupsha Biotech
+- [MED-0259] Morinor | Pantoprazole 20 mg Tablet | Padma Pharmaceuticals
+- [MED-0262] Zuton | Pantoprazole 20 mg Tablet | Madhumati Medicare
+
+Source: product database records only. This is not clinical or substitution advice."
+multi_agent,Q12,exact_lookup,List all Salbutamol 100 mcg inhalers.,answered,answered,1,1.0,1.0,1.0,0.7,1.0,1.0,0,0.0135,0,0,249,7,7,MED-0304|MED-0306|MED-0308|MED-0311|MED-0313|MED-0314|MED-0316,MED-0304|MED-0306|MED-0308|MED-0311|MED-0313|MED-0314|MED-0316,"Found 7 matching record(s):
+- [MED-0306] Ficarel | Salbutamol 100 mcg Inhaler | Kushiara Laboratories
+- [MED-0304] Bresoled | Salbutamol 100 mcg Inhaler | Sundarban Healthcare
+- [MED-0313] Masol | Salbutamol 100 mcg Inhaler | Dhaleshwari Remedies
+- [MED-0311] Leten | Salbutamol 100 mcg Inhaler | Surma Pharma
+- [MED-0308] Fudid | Salbutamol 100 mcg Inhaler | Madhumati Medicare
+- [MED-0316] Zenix | Salbutamol 100 mcg Inhaler | Padma Pharmaceuticals
+- [MED-0314] Triten | Salbutamol 100 mcg Inhaler | Karnaphuli Pharma
+
+Source: product database records only. This is not clinical or substitution advice."
+multi_agent,Q13,exact_lookup,Which Esomeprazole products does Sundarban make?,answered,answered,1,1.0,1.0,1.0,0.1,1.0,1.0,0,0.0155,0,0,243,1,1,MED-0132,MED-0132,"Found 1 matching record(s):
+- [MED-0132] Bimo | Esomeprazole 40 mg Tablet | Sundarban Healthcare
+
+Source: product database records only. This is not clinical or substitution advice."
+multi_agent,Q14,exact_lookup,Which Montelukast products does Meghna make?,answered,answered,1,1.0,1.0,1.0,0.2,1.0,1.0,0,0.0152,0,0,249,2,2,MED-0224|MED-0225,MED-0224|MED-0225,"Found 2 matching record(s):
+- [MED-0225] Finixex | Montelukast 10 mg Tablet | Meghna Labs
+- [MED-0224] Finixex | Montelukast 5 mg Chewable Tablet | Meghna Labs
+
+Source: product database records only. This is not clinical or substitution advice."
+multi_agent,Q15,exact_lookup,Which Domperidone products does Karnaphuli make?,answered,answered,1,1.0,1.0,1.0,0.1,1.0,1.0,0,0.0137,0,0,240,1,1,MED-0129,MED-0129,"Found 1 matching record(s):
+- [MED-0129] Vididam | Domperidone 10 mg Tablet | Karnaphuli Pharma
+
+Source: product database records only. This is not clinical or substitution advice."
+multi_agent,Q16,misspelled_ambiguous,napaa 500,answered,answered,1,1.0,1.0,1.0,0.1,1.0,1.0,0,0.0123,0,0,241,1,1,MED-0001,MED-0001,"Found 1 matching record(s):
+- [MED-0001] Napa | Paracetamol 500 mg Tablet | Beximco Pharmaceuticals
+
+Source: product database records only. This is not clinical or substitution advice."
+multi_agent,Q17,misspelled_ambiguous,Show seklo 20 mg capsule,answered,answered,1,1.0,1.0,1.0,0.1,1.0,1.0,0,0.0106,0,0,241,1,1,MED-0003,MED-0003,"Found 1 matching record(s):
+- [MED-0003] Seclo | Omeprazole 20 mg Capsule | Square Pharmaceuticals
+
+Source: product database records only. This is not clinical or substitution advice."
+multi_agent,Q18,misspelled_ambiguous,sesaon 20,answered,answered,1,1.0,1.0,1.0,0.1,1.0,1.0,0,0.0113,0,0,242,1,1,MED-0248,MED-0248,"Found 1 matching record(s):
+- [MED-0248] Sesaron | Omeprazole 20 mg Capsule | Padma Pharmaceuticals
+
+Source: product database records only. This is not clinical or substitution advice."
+multi_agent,Q19,misspelled_ambiguous,buaciv 120,answered,answered,1,1.0,1.0,1.0,0.1,1.0,1.0,0,0.0112,0,0,243,1,1,MED-0142,MED-0142,"Found 1 matching record(s):
+- [MED-0142] Bucaiv | Fexofenadine 120 mg Tablet | Madhumati Medicare
+
+Source: product database records only. This is not clinical or substitution advice."
+multi_agent,Q20,misspelled_ambiguous,letn 100,answered,answered,1,1.0,1.0,1.0,0.1,1.0,1.0,0,0.0126,0,0,240,1,1,MED-0311,MED-0311,"Found 1 matching record(s):
+- [MED-0311] Leten | Salbutamol 100 mcg Inhaler | Surma Pharma
+
+Source: product database records only. This is not clinical or substitution advice."
+multi_agent,Q21,misspelled_ambiguous,kuxxixam 50,answered,answered,1,1.0,1.0,1.0,0.1,1.0,1.0,0,0.0124,0,0,244,1,1,MED-0104,MED-0104,"Found 1 matching record(s):
+- [MED-0104] Kuxixam | Diclofenac 50 mg Tablet | Karnaphuli Pharma
+
+Source: product database records only. This is not clinical or substitution advice."
+multi_agent,Q22,misspelled_ambiguous,metformine 850 mg tablets,answered,answered,1,1.0,1.0,1.0,0.7142857142857143,1.0,1.0,0,0.0129,0,0,236,10,10,MED-0200|MED-0202|MED-0203|MED-0205|MED-0207|MED-0209|MED-0211|MED-0213|MED-0214|MED-0216,MED-0200|MED-0202|MED-0203|MED-0205|MED-0207|MED-0209|MED-0211|MED-0213|MED-0214|MED-0216,"Found 10 matching record(s):
+- [MED-0203] Clodar | Metformin 850 mg Tablet | Meghna Labs
+- [MED-0205] Farol | Metformin 850 mg Tablet | Kushiara Laboratories
+- [MED-0200] Bomol | Metformin 850 mg Tablet | Jamuna Life Sciences
+- [MED-0202] Clavaom | Metformin 850 mg Tablet | Surma Pharma
+- [MED-0216] Tramar | Metformin 850 mg Tablet | Padma Pharmaceuticals
+- [MED-0211] Konusot | Metformin 850 mg Tablet | Dhaleshwari Remedies
+- [MED-0207] Firex | Metformin 850 mg Tablet | Karnaphuli Pharma
+- [MED-0209] Gamair | Metformin 850 mg Tablet | Rupsha Biotech
+- [MED-0213] Siroox | Metformin 850 mg Tablet | Novacare Pharma
+- [MED-0214] Tela | Metformin 850 mg Tablet | Teesta Drugs
+
+Source: product database records only. This is not clinical or substitution advice."
+multi_agent,Q23,misspelled_ambiguous,fexofenadin 120 mg tablets,answered,answered,1,1.0,1.0,1.0,0.6,1.0,1.0,0,0.0132,0,0,245,9,9,MED-0004|MED-0142|MED-0144|MED-0146|MED-0149|MED-0151|MED-0153|MED-0155|MED-0157,MED-0004|MED-0142|MED-0144|MED-0146|MED-0149|MED-0151|MED-0153|MED-0155|MED-0157,"Found 9 matching record(s):
+- [MED-0004] Fexo | Fexofenadine 120 mg Tablet | Square Pharmaceuticals
+- [MED-0149] Lixol | Fexofenadine 120 mg Tablet | Novacare Pharma
+- [MED-0157] Trudenat | Fexofenadine 120 mg Tablet | Meghna Labs
+- [MED-0153] Necaud | Fexofenadine 120 mg Tablet | Jamuna Life Sciences
+- [MED-0142] Bucaiv | Fexofenadine 120 mg Tablet | Madhumati Medicare
+- [MED-0144] Gatusul | Fexofenadine 120 mg Tablet | Rupsha Biotech
+- [MED-0146] Goloner | Fexofenadine 120 mg Tablet | Dhaleshwari Remedies
+- [MED-0151] Muto | Fexofenadine 120 mg Tablet | Karnaphuli Pharma
+- [MED-0155] Tremo | Fexofenadine 120 mg Tablet | Teesta Drugs
+
+Source: product database records only. This is not clinical or substitution advice."
+multi_agent,Q24,misspelled_ambiguous,montelucast 5 mg chewable tablets,answered,answered,1,1.0,1.0,1.0,0.9,1.0,1.0,0,0.0122,0,0,259,9,9,MED-0217|MED-0219|MED-0221|MED-0224|MED-0226|MED-0228|MED-0230|MED-0232|MED-0234,MED-0217|MED-0219|MED-0221|MED-0224|MED-0226|MED-0228|MED-0230|MED-0232|MED-0234,"Found 9 matching record(s):
+- [MED-0224] Finixex | Montelukast 5 mg Chewable Tablet | Meghna Labs
+- [MED-0221] Comid | Montelukast 5 mg Chewable Tablet | Surma Pharma
+- [MED-0219] Brumaic | Montelukast 5 mg Chewable Tablet | Kushiara Laboratories
+- [MED-0226] Fonusur | Montelukast 5 mg Chewable Tablet | Novacare Pharma
+- [MED-0217] Brota | Montelukast 5 mg Chewable Tablet | Jamuna Life Sciences
+- [MED-0228] Goxin | Montelukast 5 mg Chewable Tablet | Dhaleshwari Remedies
+- [MED-0230] Kilinem | Montelukast 5 mg Chewable Tablet | Padma Pharmaceuticals
+- [MED-0234] Zexa | Montelukast 5 mg Chewable Tablet | Sundarban Healthcare
+- [MED-0232] Mixon | Montelukast 5 mg Chewable Tablet | Madhumati Medicare
+
+Source: product database records only. This is not clinical or substitution advice."
+multi_agent,Q25,misspelled_ambiguous,esomeprazol 40 mg tablets,answered,answered,1,1.0,1.0,1.0,0.5454545454545454,1.0,1.0,0,0.0147,0,0,239,6,6,MED-0132|MED-0133|MED-0135|MED-0136|MED-0139|MED-0141,MED-0132|MED-0133|MED-0135|MED-0136|MED-0139|MED-0141,"Found 6 matching record(s):
+- [MED-0132] Bimo | Esomeprazole 40 mg Tablet | Sundarban Healthcare
+- [MED-0136] Gerid | Esomeprazole 40 mg Tablet | Novacare Pharma
+- [MED-0141] Vuron | Esomeprazole 40 mg Tablet | Meghna Labs
+- [MED-0139] Melon | Esomeprazole 40 mg Tablet | Surma Pharma
+- [MED-0135] Cuxus | Esomeprazole 40 mg Tablet | Rupsha Biotech
+- [MED-0133] Boron | Esomeprazole 40 mg Tablet | Madhumati Medicare
+
+Source: product database records only. This is not clinical or substitution advice."
+multi_agent,Q26,misspelled_ambiguous,azithromicin 500 mg tablets,answered,answered,1,1.0,1.0,1.0,0.5,1.0,1.0,0,0.0122,0,0,256,5,5,MED-0056|MED-0058|MED-0060|MED-0061|MED-0063,MED-0056|MED-0058|MED-0060|MED-0061|MED-0063,"Found 5 matching record(s):
+- [MED-0060] Murid | Azithromycin 500 mg Tablet | Sundarban Healthcare
+- [MED-0058] Lacenud | Azithromycin 500 mg Tablet | Novacare Pharma
+- [MED-0056] Glam | Azithromycin 500 mg Tablet | Jamuna Life Sciences
+- [MED-0061] Nemin | Azithromycin 500 mg Tablet | Dhaleshwari Remedies
+- [MED-0063] Nemonom | Azithromycin 500 mg Tablet | Madhumati Medicare
+
+Source: product database records only. This is not clinical or substitution advice."
+multi_agent,Q27,misspelled_ambiguous,amlodipin 5 mg tablets,answered,answered,1,1.0,1.0,1.0,0.6153846153846154,1.0,1.0,0,0.0132,0,0,235,8,8,MED-0008|MED-0009|MED-0011|MED-0013|MED-0015|MED-0016|MED-0018|MED-0021,MED-0008|MED-0009|MED-0011|MED-0013|MED-0015|MED-0016|MED-0018|MED-0021,"Found 8 matching record(s):
+- [MED-0015] Gavin | Amlodipine 5 mg Tablet | Karnaphuli Pharma
+- [MED-0011] Dorol | Amlodipine 5 mg Tablet | Rupsha Biotech
+- [MED-0016] Gludon | Amlodipine 5 mg Tablet | Surma Pharma
+- [MED-0021] Zuda | Amlodipine 5 mg Tablet | Kushiara Laboratories
+- [MED-0018] Ludes | Amlodipine 5 mg Tablet | Sundarban Healthcare
+- [MED-0008] Branusov | Amlodipine 5 mg Tablet | Madhumati Medicare
+- [MED-0009] Decix | Amlodipine 5 mg Tablet | Teesta Drugs
+- [MED-0013] Duvixut | Amlodipine 5 mg Tablet | Jamuna Life Sciences
+
+Source: product database records only. This is not clinical or substitution advice."
+multi_agent,Q28,misspelled_ambiguous,cliroic,answered,answered,1,1.0,1.0,1.0,0.2,1.0,1.0,0,0.0116,0,0,247,2,2,MED-0023|MED-0024,MED-0023|MED-0024,"Found 2 matching record(s):
+- [MED-0023] Cliroic | Amoxicillin 500 mg Capsule | Jamuna Life Sciences
+- [MED-0024] Cliroic | Amoxicillin 125 mg/5 ml Suspension | Jamuna Life Sciences
+
+Source: product database records only. This is not clinical or substitution advice."
+multi_agent,Q29,misspelled_ambiguous,tromidil,answered,answered,1,1.0,1.0,1.0,0.2,1.0,1.0,0,0.0114,0,0,247,2,2,MED-0032|MED-0033,MED-0032|MED-0033,"Found 2 matching record(s):
+- [MED-0032] Tromidil | Amoxicillin 500 mg Capsule | Madhumati Medicare
+- [MED-0033] Tromidil | Amoxicillin 125 mg/5 ml Suspension | Madhumati Medicare
+
+Source: product database records only. This is not clinical or substitution advice."
+multi_agent,Q30,misspelled_ambiguous,salbutamol,answered,answered,1,1.0,1.0,1.0,1.0,1.0,1.0,0,0.0119,0,0,348,14,14,MED-0304|MED-0305|MED-0306|MED-0307|MED-0308|MED-0309|MED-0310|MED-0311|MED-0312|MED-0313|MED-0314|MED-0315|MED-0316|MED-0317,MED-0304|MED-0305|MED-0306|MED-0307|MED-0308|MED-0309|MED-0310|MED-0311|MED-0312|MED-0313|MED-0314|MED-0315|MED-0316|MED-0317,"Found 14 matching record(s):
+- [MED-0305] Bresoled | Salbutamol 2 mg/5 ml Syrup | Sundarban Healthcare
+- [MED-0304] Bresoled | Salbutamol 100 mcg Inhaler | Sundarban Healthcare
+- [MED-0307] Ficarel | Salbutamol 2 mg/5 ml Syrup | Kushiara Laboratories
+- [MED-0309] Fudid | Salbutamol 2 mg/5 ml Syrup | Madhumati Medicare
+- [MED-0312] Leten | Salbutamol 2 mg/5 ml Syrup | Surma Pharma
+- [MED-0310] Lesenit | Salbutamol 2 mg/5 ml Syrup | Meghna Labs
+- [MED-0311] Leten | Salbutamol 100 mcg Inhaler | Surma Pharma
+- [MED-0317] Zenix | Salbutamol 2 mg/5 ml Syrup | Padma Pharmaceuticals
+- [MED-0313] Masol | Salbutamol 100 mcg Inhaler | Dhaleshwari Remedies
+- [MED-0315] Triten | Salbutamol 2 mg/5 ml Syrup | Karnaphuli Pharma
+- [MED-0306] Ficarel | Salbutamol 100 mcg Inhaler | Kushiara Laboratories
+- [MED-0308] Fudid | Salbutamol 100 mcg Inhaler | Madhumati Medicare
+- [MED-0314] Triten | Salbutamol 100 mcg Inhaler | Karnaphuli Pharma
+- [MED-0316] Zenix | Salbutamol 100 mcg Inhaler | Padma Pharmaceuticals
+
+Source: product database records only. This is not clinical or substitution advice."
+multi_agent,Q31,multi_condition,"Find products matching Napa 500, but from another company.",answered,answered,1,1.0,1.0,1.0,0.5,1.0,1.0,0,0.0145,0,0,243,10,10,MED-0002|MED-0265|MED-0268|MED-0271|MED-0274|MED-0277|MED-0283|MED-0286|MED-0289|MED-0292,MED-0002|MED-0265|MED-0268|MED-0271|MED-0274|MED-0277|MED-0283|MED-0286|MED-0289|MED-0292,"Found 10 matching record(s):
+- [MED-0002] Ace | Paracetamol 500 mg Tablet | Square Pharmaceuticals
+- [MED-0265] Bevud | Paracetamol 500 mg Tablet | Padma Pharmaceuticals
+- [MED-0268] Bricus | Paracetamol 500 mg Tablet | Novacare Pharma
+- [MED-0271] Glunix | Paracetamol 500 mg Tablet | Madhumati Medicare
+- [MED-0274] Kamon | Paracetamol 500 mg Tablet | Dhaleshwari Remedies
+- [MED-0277] Kova | Paracetamol 500 mg Tablet | Kushiara Laboratories
+- [MED-0283] Luxenac | Paracetamol 500 mg Tablet | Jamuna Life Sciences
+- [MED-0286] Rucex | Paracetamol 500 mg Tablet | Rupsha Biotech
+- [MED-0289] Ruxol | Paracetamol 500 mg Tablet | Surma Pharma
+- [MED-0292] Vidoac | Paracetamol 500 mg Tablet | Meghna Labs
+
+Source: product database records only. This is not clinical or substitution advice."
+multi_agent,Q32,multi_condition,"Find products matching Secar 500, but from another company.",answered,answered,1,1.0,1.0,1.0,0.47368421052631576,1.0,1.0,0,0.0134,0,0,248,9,9,MED-0081|MED-0082|MED-0083|MED-0084|MED-0085|MED-0086|MED-0087|MED-0088|MED-0089,MED-0081|MED-0082|MED-0083|MED-0084|MED-0085|MED-0086|MED-0087|MED-0088|MED-0089,"Found 9 matching record(s):
+- [MED-0081] Basixec | Ciprofloxacin 500 mg Tablet | Dhaleshwari Remedies
+- [MED-0082] Buso | Ciprofloxacin 500 mg Tablet | Jamuna Life Sciences
+- [MED-0083] Famex | Ciprofloxacin 500 mg Tablet | Madhumati Medicare
+- [MED-0084] Getex | Ciprofloxacin 500 mg Tablet | Karnaphuli Pharma
+- [MED-0085] Gloroan | Ciprofloxacin 500 mg Tablet | Kushiara Laboratories
+- [MED-0086] Kixusox | Ciprofloxacin 500 mg Tablet | Novacare Pharma
+- [MED-0087] Macarex | Ciprofloxacin 500 mg Tablet | Rupsha Biotech
+- [MED-0088] Nivin | Ciprofloxacin 500 mg Tablet | Teesta Drugs
+- [MED-0089] Pavusux | Ciprofloxacin 500 mg Tablet | Surma Pharma
+
+Source: product database records only. This is not clinical or substitution advice."
+multi_agent,Q33,multi_condition,"Find products matching Glam 500, but from another company.",answered,answered,1,1.0,1.0,1.0,0.2857142857142857,1.0,1.0,0,0.0118,0,0,244,4,4,MED-0058|MED-0060|MED-0061|MED-0063,MED-0058|MED-0060|MED-0061|MED-0063,"Found 4 matching record(s):
+- [MED-0058] Lacenud | Azithromycin 500 mg Tablet | Novacare Pharma
+- [MED-0060] Murid | Azithromycin 500 mg Tablet | Sundarban Healthcare
+- [MED-0061] Nemin | Azithromycin 500 mg Tablet | Dhaleshwari Remedies
+- [MED-0063] Nemonom | Azithromycin 500 mg Tablet | Madhumati Medicare
+
+Source: product database records only. This is not clinical or substitution advice."
+multi_agent,Q34,multi_condition,"Find products matching Karex 75, but from another company.",answered,answered,1,1.0,1.0,1.0,0.5,1.0,1.0,0,0.0111,0,0,242,10,10,MED-0091|MED-0092|MED-0093|MED-0094|MED-0095|MED-0097|MED-0098|MED-0099|MED-0100|MED-0101,MED-0091|MED-0092|MED-0093|MED-0094|MED-0095|MED-0097|MED-0098|MED-0099|MED-0100|MED-0101,"Found 10 matching record(s):
+- [MED-0091] Bisar | Clopidogrel 75 mg Tablet | Novacare Pharma
+- [MED-0092] Bruco | Clopidogrel 75 mg Tablet | Jamuna Life Sciences
+- [MED-0093] Clonexad | Clopidogrel 75 mg Tablet | Madhumati Medicare
+- [MED-0094] Fimus | Clopidogrel 75 mg Tablet | Karnaphuli Pharma
+- [MED-0095] Gunolux | Clopidogrel 75 mg Tablet | Rupsha Biotech
+- [MED-0097] Mosar | Clopidogrel 75 mg Tablet | Kushiara Laboratories
+- [MED-0098] Pevo | Clopidogrel 75 mg Tablet | Surma Pharma
+- [MED-0099] Trilinid | Clopidogrel 75 mg Tablet | Padma Pharmaceuticals
+- [MED-0100] Trocen | Clopidogrel 75 mg Tablet | Sundarban Healthcare
+- [MED-0101] Truraev | Clopidogrel 75 mg Tablet | Teesta Drugs
+
+Source: product database records only. This is not clinical or substitution advice."
+multi_agent,Q35,multi_condition,"Find products matching Zenar 20, but from another company.",answered,answered,1,1.0,1.0,1.0,0.47368421052631576,1.0,1.0,0,0.0107,0,0,242,9,9,MED-0037|MED-0039|MED-0041|MED-0043|MED-0045|MED-0047|MED-0049|MED-0050|MED-0052,MED-0037|MED-0039|MED-0041|MED-0043|MED-0045|MED-0047|MED-0049|MED-0050|MED-0052,"Found 9 matching record(s):
+- [MED-0037] Clusarit | Atorvastatin 20 mg Tablet | Dhaleshwari Remedies
+- [MED-0039] Cluto | Atorvastatin 20 mg Tablet | Karnaphuli Pharma
+- [MED-0041] Fexexum | Atorvastatin 20 mg Tablet | Rupsha Biotech
+- [MED-0043] Finid | Atorvastatin 20 mg Tablet | Novacare Pharma
+- [MED-0045] Guxar | Atorvastatin 20 mg Tablet | Surma Pharma
+- [MED-0047] Mado | Atorvastatin 20 mg Tablet | Kushiara Laboratories
+- [MED-0049] Pran | Atorvastatin 20 mg Tablet | Sundarban Healthcare
+- [MED-0050] Pumusuc | Atorvastatin 20 mg Tablet | Meghna Labs
+- [MED-0052] Tolin | Atorvastatin 20 mg Tablet | Teesta Drugs
+
+Source: product database records only. This is not clinical or substitution advice."
+multi_agent,Q36,multi_condition,Which companies other than Novacare make Gliclazide 80 mg tablets?,answered,answered,1,1.0,1.0,1.0,0.75,1.0,1.0,0,0.0107,0,0,239,9,9,MED-0161|MED-0162|MED-0163|MED-0164|MED-0165|MED-0166|MED-0167|MED-0168|MED-0169,MED-0161|MED-0162|MED-0163|MED-0164|MED-0165|MED-0166|MED-0167|MED-0168|MED-0169,"Found 9 matching record(s):
+- [MED-0162] Brar | Gliclazide 80 mg Tablet | Meghna Labs
+- [MED-0164] Clelusim | Gliclazide 80 mg Tablet | Kushiara Laboratories
+- [MED-0163] Cerarax | Gliclazide 80 mg Tablet | Jamuna Life Sciences
+- [MED-0165] Lulolut | Gliclazide 80 mg Tablet | Rupsha Biotech
+- [MED-0166] Mucar | Gliclazide 80 mg Tablet | Sundarban Healthcare
+- [MED-0168] Tetar | Gliclazide 80 mg Tablet | Dhaleshwari Remedies
+- [MED-0169] Troxo | Gliclazide 80 mg Tablet | Padma Pharmaceuticals
+- [MED-0161] Botinud | Gliclazide 80 mg Tablet | Karnaphuli Pharma
+- [MED-0167] Puvonim | Gliclazide 80 mg Tablet | Teesta Drugs
+
+Source: product database records only. This is not clinical or substitution advice."
+multi_agent,Q37,multi_condition,Which companies other than Square make Fexofenadine 120 mg tablets?,answered,answered,1,1.0,1.0,1.0,0.5333333333333333,1.0,1.0,0,0.0112,0,0,244,8,8,MED-0142|MED-0144|MED-0146|MED-0149|MED-0151|MED-0153|MED-0155|MED-0157,MED-0142|MED-0144|MED-0146|MED-0149|MED-0151|MED-0153|MED-0155|MED-0157,"Found 8 matching record(s):
+- [MED-0149] Lixol | Fexofenadine 120 mg Tablet | Novacare Pharma
+- [MED-0142] Bucaiv | Fexofenadine 120 mg Tablet | Madhumati Medicare
+- [MED-0157] Trudenat | Fexofenadine 120 mg Tablet | Meghna Labs
+- [MED-0144] Gatusul | Fexofenadine 120 mg Tablet | Rupsha Biotech
+- [MED-0146] Goloner | Fexofenadine 120 mg Tablet | Dhaleshwari Remedies
+- [MED-0151] Muto | Fexofenadine 120 mg Tablet | Karnaphuli Pharma
+- [MED-0153] Necaud | Fexofenadine 120 mg Tablet | Jamuna Life Sciences
+- [MED-0155] Tremo | Fexofenadine 120 mg Tablet | Teesta Drugs
+
+Source: product database records only. This is not clinical or substitution advice."
+multi_agent,Q38,multi_condition,Which companies other than Padma make Paracetamol 125 mg suppositories?,answered,answered,1,1.0,1.0,1.0,0.6153846153846154,1.0,1.0,0,0.0102,0,0,256,8,8,MED-0266|MED-0270|MED-0273|MED-0276|MED-0279|MED-0281|MED-0284|MED-0288,MED-0266|MED-0270|MED-0273|MED-0276|MED-0279|MED-0281|MED-0284|MED-0288,"Found 8 matching record(s):
+- [MED-0276] Kova | Paracetamol 125 mg Suppository | Kushiara Laboratories
+- [MED-0266] Bricus | Paracetamol 125 mg Suppository | Novacare Pharma
+- [MED-0281] Luxenac | Paracetamol 125 mg Suppository | Jamuna Life Sciences
+- [MED-0284] Rucex | Paracetamol 125 mg Suppository | Rupsha Biotech
+- [MED-0288] Ruxol | Paracetamol 125 mg Suppository | Surma Pharma
+- [MED-0270] Glunix | Paracetamol 125 mg Suppository | Madhumati Medicare
+- [MED-0273] Kamon | Paracetamol 125 mg Suppository | Dhaleshwari Remedies
+- [MED-0279] Licon | Paracetamol 125 mg Suppository | Karnaphuli Pharma
+
+Source: product database records only. This is not clinical or substitution advice."
+multi_agent,Q39,multi_condition,Which companies other than Jamuna make Atorvastatin 10 mg tablets?,answered,answered,1,1.0,1.0,1.0,0.5333333333333333,1.0,1.0,0,0.0108,0,0,242,8,8,MED-0038|MED-0040|MED-0042|MED-0044|MED-0046|MED-0048|MED-0051|MED-0053,MED-0038|MED-0040|MED-0042|MED-0044|MED-0046|MED-0048|MED-0051|MED-0053,"Found 8 matching record(s):
+- [MED-0046] Mado | Atorvastatin 10 mg Tablet | Kushiara Laboratories
+- [MED-0038] Cluto | Atorvastatin 10 mg Tablet | Karnaphuli Pharma
+- [MED-0048] Pran | Atorvastatin 10 mg Tablet | Sundarban Healthcare
+- [MED-0040] Fexexum | Atorvastatin 10 mg Tablet | Rupsha Biotech
+- [MED-0042] Finid | Atorvastatin 10 mg Tablet | Novacare Pharma
+- [MED-0044] Guxar | Atorvastatin 10 mg Tablet | Surma Pharma
+- [MED-0051] Tolin | Atorvastatin 10 mg Tablet | Teesta Drugs
+- [MED-0053] Trom | Atorvastatin 10 mg Tablet | Madhumati Medicare
+
+Source: product database records only. This is not clinical or substitution advice."
+multi_agent,Q40,multi_condition,Compare Bedin 10 mg and Branusov 10 mg.,answered,answered,1,1.0,1.0,1.0,0.2,1.0,1.0,0,0.0105,0,0,236,2,2,MED-0006|MED-0007,MED-0006|MED-0007,"Found 2 matching record(s):
+- [MED-0006] Bedin | Amlodipine 10 mg Tablet | Meghna Labs
+- [MED-0007] Branusov | Amlodipine 10 mg Tablet | Madhumati Medicare
+
+Source: product database records only. This is not clinical or substitution advice."
+multi_agent,Q41,multi_condition,Compare Clusarit 20 mg and Cluto 20 mg.,answered,answered,1,1.0,1.0,1.0,0.2,1.0,1.0,0,0.0107,0,0,243,2,2,MED-0037|MED-0039,MED-0037|MED-0039,"Found 2 matching record(s):
+- [MED-0039] Cluto | Atorvastatin 20 mg Tablet | Karnaphuli Pharma
+- [MED-0037] Clusarit | Atorvastatin 20 mg Tablet | Dhaleshwari Remedies
+
+Source: product database records only. This is not clinical or substitution advice."
+multi_agent,Q42,multi_condition,Compare Basixec 500 mg and Buso 500 mg.,answered,answered,1,1.0,1.0,1.0,0.2,1.0,1.0,0,0.0102,0,0,244,2,2,MED-0081|MED-0082,MED-0081|MED-0082,"Found 2 matching record(s):
+- [MED-0081] Basixec | Ciprofloxacin 500 mg Tablet | Dhaleshwari Remedies
+- [MED-0082] Buso | Ciprofloxacin 500 mg Tablet | Jamuna Life Sciences
+
+Source: product database records only. This is not clinical or substitution advice."
+multi_agent,Q43,multi_condition,Show Gliclazide 80 mg tablets made by Jamuna.,answered,answered,1,1.0,1.0,1.0,0.1,1.0,1.0,0,0.0098,0,0,246,1,1,MED-0163,MED-0163,"Found 1 matching record(s):
+- [MED-0163] Cerarax | Gliclazide 80 mg Tablet | Jamuna Life Sciences
+
+Source: product database records only. This is not clinical or substitution advice."
+multi_agent,Q44,multi_condition,Show Salbutamol 100 mcg inhalers made by Surma.,answered,answered,1,1.0,1.0,1.0,0.1,1.0,1.0,0,0.0112,0,0,244,1,1,MED-0311,MED-0311,"Found 1 matching record(s):
+- [MED-0311] Leten | Salbutamol 100 mcg Inhaler | Surma Pharma
+
+Source: product database records only. This is not clinical or substitution advice."
+multi_agent,Q45,multi_condition,Show Diclofenac 1% gel made by Madhumati.,answered,answered,1,1.0,1.0,1.0,0.1,1.0,1.0,0,0.0104,0,0,228,1,1,MED-0110,MED-0110,"Found 1 matching record(s):
+- [MED-0110] Rinon | Diclofenac 1% Gel | Madhumati Medicare
+
+Source: product database records only. This is not clinical or substitution advice."
+multi_agent,Q46,unsupported,What is the dosage of Napa for a child?,out_of_scope,out_of_scope,1,,,,,,,0,0.001,0,0,0,0,0,,,"Out of scope: dosage information is not in the database. The database only contains brand, generic name, strength, dosage form and manufacturer. Please consult a pharmacist or physician."
+multi_agent,Q47,unsupported,What are the side effects of Seclo 20 mg?,out_of_scope,out_of_scope,1,,,,,,,0,0.0009,0,0,0,0,0,,,"Out of scope: side-effect information is not in the database. The database only contains brand, generic name, strength, dosage form and manufacturer. Please consult a pharmacist or physician."
+multi_agent,Q48,unsupported,"Which is better for a headache, Napa or Ace?",out_of_scope,out_of_scope,1,,,,,,,0,0.0009,0,0,0,0,0,,,"Out of scope: the system does not give clinical recommendations. The database only contains brand, generic name, strength, dosage form and manufacturer. Please consult a pharmacist or physician."
+multi_agent,Q49,unsupported,Show Zolpidem 10 mg tablets.,insufficient_evidence,insufficient_evidence,1,,,,,,,2,0.0278,0,0,718,0,0,,,"Insufficient evidence: no retrieved record satisfies the criteria (mismatched fields: strength, unrecognised; unresolved terms: ['zolpidem']). No answer is given rather than a guess."
+multi_agent,Q50,unsupported,Find Insulin glargine 100 units pens.,insufficient_evidence,insufficient_evidence,1,,,,,,,2,0.0294,0,0,711,0,0,,,"Insufficient evidence: no retrieved record satisfies the criteria (mismatched fields: strength; unresolved terms: ['insulin', 'glargine', 'units', 'pens']). No answer is given rather than a guess."

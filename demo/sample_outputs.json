@@ -1,0 +1,1054 @@
+[
+  {
+    "system": "multi_agent",
+    "question": "Find products matching Napa 500, but from another company.",
+    "answer": "Found 10 matching record(s):\n- [MED-0002] Ace | Paracetamol 500 mg Tablet | Square Pharmaceuticals\n- [MED-0265] Bevud | Paracetamol 500 mg Tablet | Padma Pharmaceuticals\n- [MED-0268] Bricus | Paracetamol 500 mg Tablet | Novacare Pharma\n- [MED-0271] Glunix | Paracetamol 500 mg Tablet | Madhumati Medicare\n- [MED-0274] Kamon | Paracetamol 500 mg Tablet | Dhaleshwari Remedies\n- [MED-0277] Kova | Paracetamol 500 mg Tablet | Kushiara Laboratories\n- [MED-0283] Luxenac | Paracetamol 500 mg Tablet | Jamuna Life Sciences\n- [MED-0286] Rucex | Paracetamol 500 mg Tablet | Rupsha Biotech\n- [MED-0289] Ruxol | Paracetamol 500 mg Tablet | Surma Pharma\n- [MED-0292] Vidoac | Paracetamol 500 mg Tablet | Meghna Labs\n\nSource: product database records only. This is not clinical or substitution advice.",
+    "answer_ids": [
+      "MED-0002",
+      "MED-0265",
+      "MED-0268",
+      "MED-0271",
+      "MED-0274",
+      "MED-0277",
+      "MED-0283",
+      "MED-0286",
+      "MED-0289",
+      "MED-0292"
+    ],
+    "status": "answered",
+    "evidence_ids": [
+      "MED-0002",
+      "MED-0265",
+      "MED-0268",
+      "MED-0271",
+      "MED-0274",
+      "MED-0277",
+      "MED-0283",
+      "MED-0286",
+      "MED-0289",
+      "MED-0292",
+      "MED-0001",
+      "MED-0082",
+      "MED-0201",
+      "MED-0189",
+      "MED-0204",
+      "MED-0202",
+      "MED-0208",
+      "MED-0187",
+      "MED-0215",
+      "MED-0205"
+    ],
+    "criteria": {
+      "intent": "alternatives",
+      "generic": "Paracetamol",
+      "strength": "500 mg",
+      "form": "Tablet",
+      "exclude_company": "Beximco Pharmaceuticals",
+      "reference_ids": [
+        "MED-0001"
+      ],
+      "notes": [
+        "reference Napa [MED-0001] -> generic=Paracetamol, strength=500 mg, form=Tablet, exclude company=Beximco Pharmaceuticals"
+      ]
+    },
+    "retries": 0,
+    "latency_s": 5.5645,
+    "llm_calls": 0,
+    "tokens": 0,
+    "context_tokens_est": 243,
+    "trace": [
+      {
+        "agent": "1. Query Analyzer",
+        "criteria": {
+          "intent": "alternatives",
+          "brands": [
+            "Napa"
+          ],
+          "strength": "500"
+        }
+      },
+      {
+        "agent": "2. Retrieval Agent",
+        "attempt": 0,
+        "strategy": "strict",
+        "log": [
+          "attempt 0: strategy=strict",
+          "resolved alternatives reference: reference Napa [MED-0001] -> generic=Paracetamol, strength=500 mg, form=Tablet, exclude company=Beximco Pharmaceuticals",
+          "SQL {'generic': 'Paracetamol', 'strength': '500 mg', 'form': 'Tablet', 'exclude_company': 'Beximco Pharmaceuticals'} -> 10 hit(s)",
+          "semantic 'Find products matching Napa 500, but from another company.' top-10 -> 10 hit(s)"
+        ],
+        "candidates": [
+          "MED-0002 (sql)",
+          "MED-0265 (sql)",
+          "MED-0268 (sql)",
+          "MED-0271 (sql)",
+          "MED-0274 (sql)",
+          "MED-0277 (sql)",
+          "MED-0283 (sql)",
+          "MED-0286 (sql)",
+          "MED-0289 (sql)",
+          "MED-0292 (sql)",
+          "MED-0001 (vector)",
+          "MED-0082 (vector)",
+          "MED-0201 (vector)",
+          "MED-0189 (vector)",
+          "MED-0204 (vector)"
+        ]
+      },
+      {
+        "agent": "3. Answer Generator",
+        "draft": "Found 10 matching record(s):\n- [MED-0002] Ace | Paracetamol 500 mg Tablet | Square Pharmaceuticals\n- [MED-0265] Bevud | Paracetamol 500 mg Tablet | Padma Pharmaceuticals\n- [MED-0268] Bricus | Paracetamol 500 mg Tablet | Novacare Pharma\n- [MED-0271] Glunix | Paracetamol 500 mg Tablet | Madhumati Medicare\n- [MED-0274] Kamon | Paracetamol 500 mg Tablet | Dhaleshwari Remedies\n- [MED-0277] Kova | Paracetamol 500 mg Tablet | Kushiara Laboratories\n- [MED-0283] Luxenac | Paracetamol 500 mg Tablet | Jamuna Life Sciences\n- [MED-0286] Rucex | Paracetamol 500 mg Tablet | Rupsha Biotech\n- [MED-0289] Ruxol | Paracetamol 500 mg Tablet | Surma Pharma\n- [MED-0292] Vidoac | Paracetamol 500 mg Tablet | Meghna Labs\n\nSource: product database records only. This is not clinical or substitution advice."
+      },
+      {
+        "agent": "4. Evidence Verifier",
+        "decision": "accept",
+        "accepted": [
+          "MED-0002",
+          "MED-0265",
+          "MED-0268",
+          "MED-0271",
+          "MED-0274",
+          "MED-0277",
+          "MED-0283",
+          "MED-0286",
+          "MED-0289",
+          "MED-0292"
+        ],
+        "rejected": {},
+        "unsupported_citations": [],
+        "feedback": "10 record(s) verified, 0 rejected"
+      }
+    ]
+  },
+  {
+    "system": "multi_agent",
+    "question": "Which company makes Seclo?",
+    "answer": "Found 1 matching record(s):\n- [MED-0003] Seclo | Omeprazole 20 mg Capsule | Square Pharmaceuticals\n\nSource: product database records only. This is not clinical or substitution advice.",
+    "answer_ids": [
+      "MED-0003"
+    ],
+    "status": "answered",
+    "evidence_ids": [
+      "MED-0003",
+      "MED-0090",
+      "MED-0080",
+      "MED-0112",
+      "MED-0079",
+      "MED-0074",
+      "MED-0073",
+      "MED-0251",
+      "MED-0250",
+      "MED-0066"
+    ],
+    "criteria": {
+      "intent": "lookup",
+      "brands": [
+        "Seclo"
+      ]
+    },
+    "retries": 0,
+    "latency_s": 0.011,
+    "llm_calls": 0,
+    "tokens": 0,
+    "context_tokens_est": 243,
+    "trace": [
+      {
+        "agent": "1. Query Analyzer",
+        "criteria": {
+          "intent": "lookup",
+          "brands": [
+            "Seclo"
+          ]
+        }
+      },
+      {
+        "agent": "2. Retrieval Agent",
+        "attempt": 0,
+        "strategy": "strict",
+        "log": [
+          "attempt 0: strategy=strict",
+          "SQL {'brand': ['Seclo']} -> 1 hit(s)",
+          "semantic 'Which company makes Seclo?' top-10 -> 10 hit(s)"
+        ],
+        "candidates": [
+          "MED-0003 (sql+vector)",
+          "MED-0090 (vector)",
+          "MED-0080 (vector)",
+          "MED-0112 (vector)",
+          "MED-0079 (vector)",
+          "MED-0074 (vector)",
+          "MED-0073 (vector)",
+          "MED-0251 (vector)",
+          "MED-0250 (vector)",
+          "MED-0066 (vector)"
+        ]
+      },
+      {
+        "agent": "3. Answer Generator",
+        "draft": "Found 10 matching record(s):\n- [MED-0003] Seclo | Omeprazole 20 mg Capsule | Square Pharmaceuticals\n- [MED-0090] Secar | Ciprofloxacin 500 mg Tablet | Sundarban Healthcare\n- [MED-0080] Rolo | Cetirizine 10 mg Tablet | Teesta Drugs\n- [MED-0112] Sison | Diclofenac 1% Gel | Kushiara Laboratories\n- [MED-0079] Rolo | Cetirizine 5 mg/5 ml Syrup | Teesta Drugs\n- [MED-0074] Glolix | Cetirizine 10 mg Tablet | Jamuna Life Sciences\n- [MED-0073] Glolix | Cetirizine 5 mg/5 ml Syrup | Jamuna Life Sciences\n- [MED-0251] Vemar | Omeprazole 40 mg Capsule | Kushiara Laboratories\n- [MED-0250] Vemar | Omeprazole 20 mg Capsule | Kushiara Laboratories\n- [MED-0066] Bicinin | Cetirizine 10 mg Tablet | Padma Pharmaceuticals\n\nSource: product database records only. This is not clinical or substitution advice."
+      },
+      {
+        "agent": "4. Evidence Verifier",
+        "decision": "accept",
+        "accepted": [
+          "MED-0003"
+        ],
+        "rejected": {
+          "MED-0090": "brand Secar not in ['Seclo']",
+          "MED-0080": "brand Rolo not in ['Seclo']",
+          "MED-0112": "brand Sison not in ['Seclo']",
+          "MED-0079": "brand Rolo not in ['Seclo']",
+          "MED-0074": "brand Glolix not in ['Seclo']",
+          "MED-0073": "brand Glolix not in ['Seclo']",
+          "MED-0251": "brand Vemar not in ['Seclo']",
+          "MED-0250": "brand Vemar not in ['Seclo']",
+          "MED-0066": "brand Bicinin not in ['Seclo']"
+        },
+        "unsupported_citations": [],
+        "feedback": "1 record(s) verified, 9 rejected"
+      }
+    ]
+  },
+  {
+    "system": "multi_agent",
+    "question": "napaa 500",
+    "answer": "Found 1 matching record(s):\n- [MED-0001] Napa | Paracetamol 500 mg Tablet | Beximco Pharmaceuticals\n\nSource: product database records only. This is not clinical or substitution advice.",
+    "answer_ids": [
+      "MED-0001"
+    ],
+    "status": "answered",
+    "evidence_ids": [
+      "MED-0001",
+      "MED-0215",
+      "MED-0031",
+      "MED-0208",
+      "MED-0189",
+      "MED-0206",
+      "MED-0204",
+      "MED-0201",
+      "MED-0192",
+      "MED-0179"
+    ],
+    "criteria": {
+      "intent": "lookup",
+      "brands": [
+        "Napa"
+      ],
+      "strength": "500",
+      "notes": [
+        "'napaa' grounded to brand 'Napa' (similarity 89)"
+      ]
+    },
+    "retries": 0,
+    "latency_s": 0.0118,
+    "llm_calls": 0,
+    "tokens": 0,
+    "context_tokens_est": 241,
+    "trace": [
+      {
+        "agent": "1. Query Analyzer",
+        "criteria": {
+          "intent": "lookup",
+          "brands": [
+            "Napa"
+          ],
+          "strength": "500",
+          "notes": [
+            "'napaa' grounded to brand 'Napa' (similarity 89)"
+          ]
+        }
+      },
+      {
+        "agent": "2. Retrieval Agent",
+        "attempt": 0,
+        "strategy": "strict",
+        "log": [
+          "attempt 0: strategy=strict",
+          "SQL {'brand': ['Napa'], 'strength': '500'} -> 1 hit(s)",
+          "semantic 'napaa 500' top-10 -> 10 hit(s)"
+        ],
+        "candidates": [
+          "MED-0001 (sql+vector)",
+          "MED-0215 (vector)",
+          "MED-0031 (vector)",
+          "MED-0208 (vector)",
+          "MED-0189 (vector)",
+          "MED-0206 (vector)",
+          "MED-0204 (vector)",
+          "MED-0201 (vector)",
+          "MED-0192 (vector)",
+          "MED-0179 (vector)"
+        ]
+      },
+      {
+        "agent": "3. Answer Generator",
+        "draft": "Found 10 matching record(s):\n- [MED-0001] Napa | Paracetamol 500 mg Tablet | Beximco Pharmaceuticals\n- [MED-0215] Tonael | Metformin 500 mg Tablet | Sundarban Healthcare\n- [MED-0031] Taxinis | Amoxicillin 500 mg Capsule | Teesta Drugs\n- [MED-0208] Gamair | Metformin 500 mg Tablet | Rupsha Biotech\n- [MED-0189] Triroat | Levocetirizine 5 mg Tablet | Teesta Drugs\n- [MED-0206] Firex | Metformin 500 mg Tablet | Karnaphuli Pharma\n- [MED-0204] Farol | Metformin 500 mg Tablet | Kushiara Laboratories\n- [MED-0201] Clavaom | Metformin 500 mg Tablet | Surma Pharma\n- [MED-0192] Fiver | Losartan 50 mg Tablet | Jamuna Life Sciences\n- [MED-0179] Bavidem | Levocetirizine 5 mg Tablet | Novacare Pharma\n\nSource: product database records only. This is not clinical or substitution advice."
+      },
+      {
+        "agent": "4. Evidence Verifier",
+        "decision": "accept",
+        "accepted": [
+          "MED-0001"
+        ],
+        "rejected": {
+          "MED-0215": "brand Tonael not in ['Napa']",
+          "MED-0031": "brand Taxinis not in ['Napa']",
+          "MED-0208": "brand Gamair not in ['Napa']",
+          "MED-0189": "brand Triroat not in ['Napa']",
+          "MED-0206": "brand Firex not in ['Napa']",
+          "MED-0204": "brand Farol not in ['Napa']",
+          "MED-0201": "brand Clavaom not in ['Napa']",
+          "MED-0192": "brand Fiver not in ['Napa']",
+          "MED-0179": "brand Bavidem not in ['Napa']"
+        },
+        "unsupported_citations": [],
+        "feedback": "1 record(s) verified, 9 rejected"
+      }
+    ]
+  },
+  {
+    "system": "multi_agent",
+    "question": "montelucast 5 mg chewable tablets",
+    "answer": "Found 9 matching record(s):\n- [MED-0224] Finixex | Montelukast 5 mg Chewable Tablet | Meghna Labs\n- [MED-0221] Comid | Montelukast 5 mg Chewable Tablet | Surma Pharma\n- [MED-0219] Brumaic | Montelukast 5 mg Chewable Tablet | Kushiara Laboratories\n- [MED-0226] Fonusur | Montelukast 5 mg Chewable Tablet | Novacare Pharma\n- [MED-0217] Brota | Montelukast 5 mg Chewable Tablet | Jamuna Life Sciences\n- [MED-0228] Goxin | Montelukast 5 mg Chewable Tablet | Dhaleshwari Remedies\n- [MED-0230] Kilinem | Montelukast 5 mg Chewable Tablet | Padma Pharmaceuticals\n- [MED-0234] Zexa | Montelukast 5 mg Chewable Tablet | Sundarban Healthcare\n- [MED-0232] Mixon | Montelukast 5 mg Chewable Tablet | Madhumati Medicare\n\nSource: product database records only. This is not clinical or substitution advice.",
+    "answer_ids": [
+      "MED-0224",
+      "MED-0221",
+      "MED-0219",
+      "MED-0226",
+      "MED-0217",
+      "MED-0228",
+      "MED-0230",
+      "MED-0234",
+      "MED-0232"
+    ],
+    "status": "answered",
+    "evidence_ids": [
+      "MED-0224",
+      "MED-0221",
+      "MED-0219",
+      "MED-0226",
+      "MED-0217",
+      "MED-0228",
+      "MED-0230",
+      "MED-0234",
+      "MED-0232",
+      "MED-0225"
+    ],
+    "criteria": {
+      "intent": "lookup",
+      "generic": "Montelukast",
+      "strength": "5 mg",
+      "form": "Chewable Tablet",
+      "notes": [
+        "'montelucast' grounded to generic 'Montelukast' (similarity 91)"
+      ]
+    },
+    "retries": 0,
+    "latency_s": 0.0103,
+    "llm_calls": 0,
+    "tokens": 0,
+    "context_tokens_est": 259,
+    "trace": [
+      {
+        "agent": "1. Query Analyzer",
+        "criteria": {
+          "intent": "lookup",
+          "generic": "Montelukast",
+          "strength": "5 mg",
+          "form": "Chewable Tablet",
+          "notes": [
+            "'montelucast' grounded to generic 'Montelukast' (similarity 91)"
+          ]
+        }
+      },
+      {
+        "agent": "2. Retrieval Agent",
+        "attempt": 0,
+        "strategy": "strict",
+        "log": [
+          "attempt 0: strategy=strict",
+          "SQL {'generic': 'Montelukast', 'strength': '5 mg', 'form': 'Chewable Tablet'} -> 9 hit(s)",
+          "semantic 'montelucast 5 mg chewable tablets' top-10 -> 10 hit(s)"
+        ],
+        "candidates": [
+          "MED-0224 (sql+vector)",
+          "MED-0221 (sql+vector)",
+          "MED-0219 (sql+vector)",
+          "MED-0226 (sql+vector)",
+          "MED-0217 (sql+vector)",
+          "MED-0228 (sql+vector)",
+          "MED-0230 (sql+vector)",
+          "MED-0234 (sql+vector)",
+          "MED-0232 (sql+vector)",
+          "MED-0225 (vector)"
+        ]
+      },
+      {
+        "agent": "3. Answer Generator",
+        "draft": "Found 10 matching record(s):\n- [MED-0224] Finixex | Montelukast 5 mg Chewable Tablet | Meghna Labs\n- [MED-0221] Comid | Montelukast 5 mg Chewable Tablet | Surma Pharma\n- [MED-0219] Brumaic | Montelukast 5 mg Chewable Tablet | Kushiara Laboratories\n- [MED-0226] Fonusur | Montelukast 5 mg Chewable Tablet | Novacare Pharma\n- [MED-0217] Brota | Montelukast 5 mg Chewable Tablet | Jamuna Life Sciences\n- [MED-0228] Goxin | Montelukast 5 mg Chewable Tablet | Dhaleshwari Remedies\n- [MED-0230] Kilinem | Montelukast 5 mg Chewable Tablet | Padma Pharmaceuticals\n- [MED-0234] Zexa | Montelukast 5 mg Chewable Tablet | Sundarban Healthcare\n- [MED-0232] Mixon | Montelukast 5 mg Chewable Tablet | Madhumati Medicare\n- [MED-0225] Finixex | Montelukast 10 mg Tablet | Meghna Labs\n\nSource: product database records only. This is not clinical or substitution advice."
+      },
+      {
+        "agent": "4. Evidence Verifier",
+        "decision": "accept",
+        "accepted": [
+          "MED-0224",
+          "MED-0221",
+          "MED-0219",
+          "MED-0226",
+          "MED-0217",
+          "MED-0228",
+          "MED-0230",
+          "MED-0234",
+          "MED-0232"
+        ],
+        "rejected": {
+          "MED-0225": "strength 10 mg != 5 mg"
+        },
+        "unsupported_citations": [],
+        "feedback": "9 record(s) verified, 1 rejected"
+      }
+    ]
+  },
+  {
+    "system": "multi_agent",
+    "question": "Which companies other than Square make Fexofenadine 120 mg tablets?",
+    "answer": "Found 8 matching record(s):\n- [MED-0149] Lixol | Fexofenadine 120 mg Tablet | Novacare Pharma\n- [MED-0142] Bucaiv | Fexofenadine 120 mg Tablet | Madhumati Medicare\n- [MED-0157] Trudenat | Fexofenadine 120 mg Tablet | Meghna Labs\n- [MED-0144] Gatusul | Fexofenadine 120 mg Tablet | Rupsha Biotech\n- [MED-0146] Goloner | Fexofenadine 120 mg Tablet | Dhaleshwari Remedies\n- [MED-0151] Muto | Fexofenadine 120 mg Tablet | Karnaphuli Pharma\n- [MED-0153] Necaud | Fexofenadine 120 mg Tablet | Jamuna Life Sciences\n- [MED-0155] Tremo | Fexofenadine 120 mg Tablet | Teesta Drugs\n\nSource: product database records only. This is not clinical or substitution advice.",
+    "answer_ids": [
+      "MED-0149",
+      "MED-0142",
+      "MED-0157",
+      "MED-0144",
+      "MED-0146",
+      "MED-0151",
+      "MED-0153",
+      "MED-0155"
+    ],
+    "status": "answered",
+    "evidence_ids": [
+      "MED-0149",
+      "MED-0142",
+      "MED-0157",
+      "MED-0144",
+      "MED-0146",
+      "MED-0151",
+      "MED-0153",
+      "MED-0155",
+      "MED-0004",
+      "MED-0158",
+      "MED-0150",
+      "MED-0159",
+      "MED-0148",
+      "MED-0143",
+      "MED-0145"
+    ],
+    "criteria": {
+      "intent": "alternatives",
+      "generic": "Fexofenadine",
+      "strength": "120 mg",
+      "form": "Tablet",
+      "exclude_company": "Square Pharmaceuticals"
+    },
+    "retries": 0,
+    "latency_s": 0.011,
+    "llm_calls": 0,
+    "tokens": 0,
+    "context_tokens_est": 244,
+    "trace": [
+      {
+        "agent": "1. Query Analyzer",
+        "criteria": {
+          "intent": "alternatives",
+          "generic": "Fexofenadine",
+          "strength": "120 mg",
+          "form": "Tablet",
+          "exclude_company": "Square Pharmaceuticals"
+        }
+      },
+      {
+        "agent": "2. Retrieval Agent",
+        "attempt": 0,
+        "strategy": "strict",
+        "log": [
+          "attempt 0: strategy=strict",
+          "SQL {'generic': 'Fexofenadine', 'strength': '120 mg', 'form': 'Tablet', 'exclude_company': 'Square Pharmaceuticals'} -> 8 hit(s)",
+          "semantic 'Which companies other than Square make Fexofenadine 120 mg tablets?' top-10 -> 10 hit(s)"
+        ],
+        "candidates": [
+          "MED-0149 (sql+vector)",
+          "MED-0142 (sql+vector)",
+          "MED-0157 (sql+vector)",
+          "MED-0144 (sql)",
+          "MED-0146 (sql)",
+          "MED-0151 (sql)",
+          "MED-0153 (sql)",
+          "MED-0155 (sql)",
+          "MED-0004 (vector)",
+          "MED-0158 (vector)",
+          "MED-0150 (vector)",
+          "MED-0159 (vector)",
+          "MED-0148 (vector)",
+          "MED-0143 (vector)",
+          "MED-0145 (vector)"
+        ]
+      },
+      {
+        "agent": "3. Answer Generator",
+        "draft": "Found 10 matching record(s):\n- [MED-0149] Lixol | Fexofenadine 120 mg Tablet | Novacare Pharma\n- [MED-0142] Bucaiv | Fexofenadine 120 mg Tablet | Madhumati Medicare\n- [MED-0157] Trudenat | Fexofenadine 120 mg Tablet | Meghna Labs\n- [MED-0144] Gatusul | Fexofenadine 120 mg Tablet | Rupsha Biotech\n- [MED-0146] Goloner | Fexofenadine 120 mg Tablet | Dhaleshwari Remedies\n- [MED-0151] Muto | Fexofenadine 120 mg Tablet | Karnaphuli Pharma\n- [MED-0153] Necaud | Fexofenadine 120 mg Tablet | Jamuna Life Sciences\n- [MED-0155] Tremo | Fexofenadine 120 mg Tablet | Teesta Drugs\n- [MED-0004] Fexo | Fexofenadine 120 mg Tablet | Square Pharmaceuticals\n- [MED-0158] Trudenat | Fexofenadine 180 mg Tablet | Meghna Labs\n\nSource: product database records only. This is not clinical or substitution advice."
+      },
+      {
+        "agent": "4. Evidence Verifier",
+        "decision": "accept",
+        "accepted": [
+          "MED-0149",
+          "MED-0142",
+          "MED-0157",
+          "MED-0144",
+          "MED-0146",
+          "MED-0151",
+          "MED-0153",
+          "MED-0155"
+        ],
+        "rejected": {
+          "MED-0004": "company Square Pharmaceuticals is the excluded manufacturer",
+          "MED-0158": "strength 180 mg != 120 mg"
+        },
+        "unsupported_citations": [],
+        "feedback": "8 record(s) verified, 2 rejected"
+      }
+    ]
+  },
+  {
+    "system": "multi_agent",
+    "question": "Compare Bedin 10 mg and Branusov 10 mg.",
+    "answer": "Found 2 matching record(s):\n- [MED-0006] Bedin | Amlodipine 10 mg Tablet | Meghna Labs\n- [MED-0007] Branusov | Amlodipine 10 mg Tablet | Madhumati Medicare\n\nSource: product database records only. This is not clinical or substitution advice.",
+    "answer_ids": [
+      "MED-0006",
+      "MED-0007"
+    ],
+    "status": "answered",
+    "evidence_ids": [
+      "MED-0006",
+      "MED-0007",
+      "MED-0179",
+      "MED-0008",
+      "MED-0119",
+      "MED-0215",
+      "MED-0120",
+      "MED-0183",
+      "MED-0200",
+      "MED-0128"
+    ],
+    "criteria": {
+      "intent": "compare",
+      "brands": [
+        "Bedin",
+        "Branusov"
+      ],
+      "strength": "10 mg"
+    },
+    "retries": 0,
+    "latency_s": 0.0104,
+    "llm_calls": 0,
+    "tokens": 0,
+    "context_tokens_est": 236,
+    "trace": [
+      {
+        "agent": "1. Query Analyzer",
+        "criteria": {
+          "intent": "compare",
+          "brands": [
+            "Bedin",
+            "Branusov"
+          ],
+          "strength": "10 mg"
+        }
+      },
+      {
+        "agent": "2. Retrieval Agent",
+        "attempt": 0,
+        "strategy": "strict",
+        "log": [
+          "attempt 0: strategy=strict",
+          "SQL {'brand': ['Bedin', 'Branusov'], 'strength': '10 mg'} -> 2 hit(s)",
+          "semantic 'Compare Bedin 10 mg and Branusov 10 mg.' top-10 -> 10 hit(s)"
+        ],
+        "candidates": [
+          "MED-0006 (sql+vector)",
+          "MED-0007 (sql+vector)",
+          "MED-0179 (vector)",
+          "MED-0008 (vector)",
+          "MED-0119 (vector)",
+          "MED-0215 (vector)",
+          "MED-0120 (vector)",
+          "MED-0183 (vector)",
+          "MED-0200 (vector)",
+          "MED-0128 (vector)"
+        ]
+      },
+      {
+        "agent": "3. Answer Generator",
+        "draft": "Found 10 matching record(s):\n- [MED-0006] Bedin | Amlodipine 10 mg Tablet | Meghna Labs\n- [MED-0007] Branusov | Amlodipine 10 mg Tablet | Madhumati Medicare\n- [MED-0179] Bavidem | Levocetirizine 5 mg Tablet | Novacare Pharma\n- [MED-0008] Branusov | Amlodipine 5 mg Tablet | Madhumati Medicare\n- [MED-0119] Bralin | Domperidone 10 mg Tablet | Teesta Drugs\n- [MED-0215] Tonael | Metformin 500 mg Tablet | Sundarban Healthcare\n- [MED-0120] Brena | Domperidone 10 mg Tablet | Meghna Labs\n- [MED-0183] Gicin | Levocetirizine 5 mg Tablet | Sundarban Healthcare\n- [MED-0200] Bomol | Metformin 850 mg Tablet | Jamuna Life Sciences\n- [MED-0128] Vano | Domperidone 10 mg Tablet | Surma Pharma\n\nSource: product database records only. This is not clinical or substitution advice."
+      },
+      {
+        "agent": "4. Evidence Verifier",
+        "decision": "accept",
+        "accepted": [
+          "MED-0006",
+          "MED-0007"
+        ],
+        "rejected": {
+          "MED-0179": "brand Bavidem not in ['Bedin', 'Branusov']",
+          "MED-0008": "strength 5 mg != 10 mg",
+          "MED-0119": "brand Bralin not in ['Bedin', 'Branusov']",
+          "MED-0215": "brand Tonael not in ['Bedin', 'Branusov']",
+          "MED-0120": "brand Brena not in ['Bedin', 'Branusov']",
+          "MED-0183": "brand Gicin not in ['Bedin', 'Branusov']",
+          "MED-0200": "brand Bomol not in ['Bedin', 'Branusov']",
+          "MED-0128": "brand Vano not in ['Bedin', 'Branusov']"
+        },
+        "unsupported_citations": [],
+        "feedback": "2 record(s) verified, 8 rejected"
+      }
+    ]
+  },
+  {
+    "system": "multi_agent",
+    "question": "Napa 650",
+    "answer": "Insufficient evidence: no retrieved record satisfies the criteria (mismatched fields: brand, strength; unresolved terms: none). No answer is given rather than a guess.",
+    "answer_ids": [],
+    "status": "insufficient_evidence",
+    "evidence_ids": [
+      "MED-0001",
+      "MED-0215",
+      "MED-0189",
+      "MED-0206",
+      "MED-0109",
+      "MED-0207",
+      "MED-0091",
+      "MED-0214",
+      "MED-0182",
+      "MED-0183",
+      "MED-0112",
+      "MED-0192",
+      "MED-0162",
+      "MED-0185",
+      "MED-0090",
+      "MED-0187",
+      "MED-0303",
+      "MED-0113",
+      "MED-0105",
+      "MED-0082",
+      "MED-0106",
+      "MED-0205",
+      "MED-0290",
+      "MED-0166"
+    ],
+    "criteria": {
+      "intent": "lookup",
+      "brands": [
+        "Napa"
+      ],
+      "strength": "650"
+    },
+    "retries": 2,
+    "latency_s": 0.0282,
+    "llm_calls": 0,
+    "tokens": 0,
+    "context_tokens_est": 721,
+    "trace": [
+      {
+        "agent": "1. Query Analyzer",
+        "criteria": {
+          "intent": "lookup",
+          "brands": [
+            "Napa"
+          ],
+          "strength": "650"
+        }
+      },
+      {
+        "agent": "2. Retrieval Agent",
+        "attempt": 0,
+        "strategy": "strict",
+        "log": [
+          "attempt 0: strategy=strict",
+          "SQL {'brand': ['Napa'], 'strength': '650'} -> 0 hit(s)",
+          "semantic 'Napa 650' top-10 -> 10 hit(s)"
+        ],
+        "candidates": [
+          "MED-0001 (vector)",
+          "MED-0215 (vector)",
+          "MED-0189 (vector)",
+          "MED-0206 (vector)",
+          "MED-0109 (vector)",
+          "MED-0207 (vector)",
+          "MED-0091 (vector)",
+          "MED-0214 (vector)",
+          "MED-0182 (vector)",
+          "MED-0183 (vector)"
+        ]
+      },
+      {
+        "agent": "3. Answer Generator",
+        "draft": "Found 10 matching record(s):\n- [MED-0001] Napa | Paracetamol 500 mg Tablet | Beximco Pharmaceuticals\n- [MED-0215] Tonael | Metformin 500 mg Tablet | Sundarban Healthcare\n- [MED-0189] Triroat | Levocetirizine 5 mg Tablet | Teesta Drugs\n- [MED-0206] Firex | Metformin 500 mg Tablet | Karnaphuli Pharma\n- [MED-0109] Protarir | Diclofenac 50 mg Tablet | Sundarban Healthcare\n- [MED-0207] Firex | Metformin 850 mg Tablet | Karnaphuli Pharma\n- [MED-0091] Bisar | Clopidogrel 75 mg Tablet | Novacare Pharma\n- [MED-0214] Tela | Metformin 850 mg Tablet | Teesta Drugs\n- [MED-0182] Fomon | Levocetirizine 5 mg Tablet | Rupsha Biotech\n- [MED-0183] Gicin | Levocetirizine 5 mg Tablet | Sundarban Healthcare\n\nSource: product database records only. This is not clinical or substitution advice."
+      },
+      {
+        "agent": "4. Evidence Verifier",
+        "decision": "retry",
+        "accepted": [],
+        "rejected": {
+          "MED-0001": "strength 500 mg != 650",
+          "MED-0215": "brand Tonael not in ['Napa']",
+          "MED-0189": "brand Triroat not in ['Napa']",
+          "MED-0206": "brand Firex not in ['Napa']",
+          "MED-0109": "brand Protarir not in ['Napa']",
+          "MED-0207": "brand Firex not in ['Napa']",
+          "MED-0091": "brand Bisar not in ['Napa']",
+          "MED-0214": "brand Tela not in ['Napa']",
+          "MED-0182": "brand Fomon not in ['Napa']",
+          "MED-0183": "brand Gicin not in ['Napa']"
+        },
+        "unsupported_citations": [],
+        "feedback": "no retrieved record satisfies the criteria (mismatched fields: brand, strength; unresolved terms: none)"
+      },
+      {
+        "agent": "2. Retrieval Agent",
+        "attempt": 1,
+        "strategy": "regrounded",
+        "log": [
+          "attempt 1: strategy=regrounded",
+          "SQL {'brand': ['Napa'], 'strength': '650'} -> 0 hit(s)",
+          "semantic 'Brand: Napa | Strength: 650' top-10 -> 10 hit(s)"
+        ],
+        "candidates": [
+          "MED-0001 (vector)",
+          "MED-0112 (vector)",
+          "MED-0109 (vector)",
+          "MED-0192 (vector)",
+          "MED-0162 (vector)",
+          "MED-0207 (vector)",
+          "MED-0185 (vector)",
+          "MED-0090 (vector)",
+          "MED-0189 (vector)",
+          "MED-0187 (vector)"
+        ]
+      },
+      {
+        "agent": "3. Answer Generator",
+        "draft": "Found 10 matching record(s):\n- [MED-0001] Napa | Paracetamol 500 mg Tablet | Beximco Pharmaceuticals\n- [MED-0112] Sison | Diclofenac 1% Gel | Kushiara Laboratories\n- [MED-0109] Protarir | Diclofenac 50 mg Tablet | Sundarban Healthcare\n- [MED-0192] Fiver | Losartan 50 mg Tablet | Jamuna Life Sciences\n- [MED-0162] Brar | Gliclazide 80 mg Tablet | Meghna Labs\n- [MED-0207] Firex | Metformin 850 mg Tablet | Karnaphuli Pharma\n- [MED-0185] Letus | Levocetirizine 5 mg Tablet | Jamuna Life Sciences\n- [MED-0090] Secar | Ciprofloxacin 500 mg Tablet | Sundarban Healthcare\n- [MED-0189] Triroat | Levocetirizine 5 mg Tablet | Teesta Drugs\n- [MED-0187] Rutid | Levocetirizine 5 mg Tablet | Meghna Labs\n\nSource: product database records only. This is not clinical or substitution advice."
+      },
+      {
+        "agent": "4. Evidence Verifier",
+        "decision": "retry",
+        "accepted": [],
+        "rejected": {
+          "MED-0001": "strength 500 mg != 650",
+          "MED-0112": "brand Sison not in ['Napa']",
+          "MED-0109": "brand Protarir not in ['Napa']",
+          "MED-0192": "brand Fiver not in ['Napa']",
+          "MED-0162": "brand Brar not in ['Napa']",
+          "MED-0207": "brand Firex not in ['Napa']",
+          "MED-0185": "brand Letus not in ['Napa']",
+          "MED-0090": "brand Secar not in ['Napa']",
+          "MED-0189": "brand Triroat not in ['Napa']",
+          "MED-0187": "brand Rutid not in ['Napa']"
+        },
+        "unsupported_citations": [],
+        "feedback": "no retrieved record satisfies the criteria (mismatched fields: brand, strength; unresolved terms: none)"
+      },
+      {
+        "agent": "2. Retrieval Agent",
+        "attempt": 2,
+        "strategy": "broad",
+        "log": [
+          "attempt 2: strategy=broad",
+          "SQL {'brand': ['Napa']} -> 1 hit(s)",
+          "semantic 'Brand: Napa | Strength: 650' top-20 -> 20 hit(s)"
+        ],
+        "candidates": [
+          "MED-0001 (sql+vector)",
+          "MED-0112 (vector)",
+          "MED-0109 (vector)",
+          "MED-0192 (vector)",
+          "MED-0162 (vector)",
+          "MED-0207 (vector)",
+          "MED-0185 (vector)",
+          "MED-0090 (vector)",
+          "MED-0189 (vector)",
+          "MED-0187 (vector)",
+          "MED-0206 (vector)",
+          "MED-0303 (vector)",
+          "MED-0113 (vector)",
+          "MED-0105 (vector)",
+          "MED-0082 (vector)"
+        ]
+      },
+      {
+        "agent": "3. Answer Generator",
+        "draft": "Found 10 matching record(s):\n- [MED-0001] Napa | Paracetamol 500 mg Tablet | Beximco Pharmaceuticals\n- [MED-0112] Sison | Diclofenac 1% Gel | Kushiara Laboratories\n- [MED-0109] Protarir | Diclofenac 50 mg Tablet | Sundarban Healthcare\n- [MED-0192] Fiver | Losartan 50 mg Tablet | Jamuna Life Sciences\n- [MED-0162] Brar | Gliclazide 80 mg Tablet | Meghna Labs\n- [MED-0207] Firex | Metformin 850 mg Tablet | Karnaphuli Pharma\n- [MED-0185] Letus | Levocetirizine 5 mg Tablet | Jamuna Life Sciences\n- [MED-0090] Secar | Ciprofloxacin 500 mg Tablet | Sundarban Healthcare\n- [MED-0189] Triroat | Levocetirizine 5 mg Tablet | Teesta Drugs\n- [MED-0187] Rutid | Levocetirizine 5 mg Tablet | Meghna Labs\n\nSource: product database records only. This is not clinical or substitution advice."
+      },
+      {
+        "agent": "4. Evidence Verifier",
+        "decision": "abstain",
+        "accepted": [],
+        "rejected": {
+          "MED-0001": "strength 500 mg != 650",
+          "MED-0112": "brand Sison not in ['Napa']",
+          "MED-0109": "brand Protarir not in ['Napa']",
+          "MED-0192": "brand Fiver not in ['Napa']",
+          "MED-0162": "brand Brar not in ['Napa']",
+          "MED-0207": "brand Firex not in ['Napa']",
+          "MED-0185": "brand Letus not in ['Napa']",
+          "MED-0090": "brand Secar not in ['Napa']",
+          "MED-0189": "brand Triroat not in ['Napa']",
+          "MED-0187": "brand Rutid not in ['Napa']"
+        },
+        "unsupported_citations": [],
+        "feedback": "no retrieved record satisfies the criteria (mismatched fields: brand, strength; unresolved terms: none)"
+      }
+    ]
+  },
+  {
+    "system": "multi_agent",
+    "question": "What are the side effects of Seclo 20 mg?",
+    "answer": "Out of scope: side-effect information is not in the database. The database only contains brand, generic name, strength, dosage form and manufacturer. Please consult a pharmacist or physician.",
+    "answer_ids": [],
+    "status": "out_of_scope",
+    "evidence_ids": [],
+    "criteria": {
+      "intent": "out_of_scope",
+      "brands": [
+        "Seclo"
+      ],
+      "strength": "20 mg",
+      "unresolved": [
+        "side",
+        "effects"
+      ],
+      "out_of_scope_reason": "side-effect information is not in the database"
+    },
+    "retries": 0,
+    "latency_s": 0.0009,
+    "llm_calls": 0,
+    "tokens": 0,
+    "context_tokens_est": 0,
+    "trace": [
+      {
+        "agent": "1. Query Analyzer",
+        "criteria": {
+          "intent": "out_of_scope",
+          "brands": [
+            "Seclo"
+          ],
+          "strength": "20 mg",
+          "unresolved": [
+            "side",
+            "effects"
+          ],
+          "out_of_scope_reason": "side-effect information is not in the database"
+        }
+      }
+    ]
+  },
+  {
+    "system": "multi_agent",
+    "question": "Show Zolpidem 10 mg tablets.",
+    "answer": "Insufficient evidence: no retrieved record satisfies the criteria (mismatched fields: strength, unrecognised; unresolved terms: ['zolpidem']). No answer is given rather than a guess.",
+    "answer_ids": [],
+    "status": "insufficient_evidence",
+    "evidence_ids": [
+      "MED-0234",
+      "MED-0235",
+      "MED-0130",
+      "MED-0020",
+      "MED-0240",
+      "MED-0021",
+      "MED-0241",
+      "MED-0159",
+      "MED-0246",
+      "MED-0262",
+      "MED-0162",
+      "MED-0225",
+      "MED-0006",
+      "MED-0224",
+      "MED-0108",
+      "MED-0192",
+      "MED-0050",
+      "MED-0164",
+      "MED-0017",
+      "MED-0166",
+      "MED-0120",
+      "MED-0127",
+      "MED-0203",
+      "MED-0297"
+    ],
+    "criteria": {
+      "intent": "lookup",
+      "strength": "10 mg",
+      "form": "Tablet",
+      "unresolved": [
+        "zolpidem"
+      ]
+    },
+    "retries": 2,
+    "latency_s": 0.0282,
+    "llm_calls": 0,
+    "tokens": 0,
+    "context_tokens_est": 718,
+    "trace": [
+      {
+        "agent": "1. Query Analyzer",
+        "criteria": {
+          "intent": "lookup",
+          "strength": "10 mg",
+          "form": "Tablet",
+          "unresolved": [
+            "zolpidem"
+          ]
+        }
+      },
+      {
+        "agent": "2. Retrieval Agent",
+        "attempt": 0,
+        "strategy": "strict",
+        "log": [
+          "attempt 0: strategy=strict",
+          "SQL {'strength': '10 mg', 'form': 'Tablet'} -> 0 hit(s)",
+          "semantic 'Show Zolpidem 10 mg tablets.' top-10 -> 10 hit(s)"
+        ],
+        "candidates": [
+          "MED-0234 (vector)",
+          "MED-0235 (vector)",
+          "MED-0130 (vector)",
+          "MED-0020 (vector)",
+          "MED-0240 (vector)",
+          "MED-0021 (vector)",
+          "MED-0241 (vector)",
+          "MED-0159 (vector)",
+          "MED-0246 (vector)",
+          "MED-0262 (vector)"
+        ]
+      },
+      {
+        "agent": "3. Answer Generator",
+        "draft": "Found 10 matching record(s):\n- [MED-0234] Zexa | Montelukast 5 mg Chewable Tablet | Sundarban Healthcare\n- [MED-0235] Zexa | Montelukast 10 mg Tablet | Sundarban Healthcare\n- [MED-0130] Zita | Domperidone 10 mg Tablet | Kushiara Laboratories\n- [MED-0020] Zuda | Amlodipine 10 mg Tablet | Kushiara Laboratories\n- [MED-0240] Glerol | Omeprazole 20 mg Capsule | Meghna Labs\n- [MED-0021] Zuda | Amlodipine 5 mg Tablet | Kushiara Laboratories\n- [MED-0241] Glerol | Omeprazole 40 mg Capsule | Meghna Labs\n- [MED-0159] Zisoac | Fexofenadine 180 mg Tablet | Kushiara Laboratories\n- [MED-0246] Pronen | Omeprazole 20 mg Capsule | Dhaleshwari Remedies\n- [MED-0262] Zuton | Pantoprazole 20 mg Tablet | Madhumati Medicare\n\nSource: product database records only. This is not clinical or substitution advice."
+      },
+      {
+        "agent": "4. Evidence Verifier",
+        "decision": "retry",
+        "accepted": [],
+        "rejected": {
+          "MED-0234": "strength 5 mg != 10 mg",
+          "MED-0235": "unrecognised term 'zolpidem' does not match this record",
+          "MED-0130": "unrecognised term 'zolpidem' does not match this record",
+          "MED-0020": "unrecognised term 'zolpidem' does not match this record",
+          "MED-0240": "strength 20 mg != 10 mg",
+          "MED-0021": "strength 5 mg != 10 mg",
+          "MED-0241": "strength 40 mg != 10 mg",
+          "MED-0159": "strength 180 mg != 10 mg",
+          "MED-0246": "strength 20 mg != 10 mg",
+          "MED-0262": "strength 20 mg != 10 mg"
+        },
+        "unsupported_citations": [],
+        "feedback": "no retrieved record satisfies the criteria (mismatched fields: strength, unrecognised; unresolved terms: ['zolpidem'])"
+      },
+      {
+        "agent": "2. Retrieval Agent",
+        "attempt": 1,
+        "strategy": "regrounded",
+        "log": [
+          "attempt 1: strategy=regrounded",
+          "re-grounding found no better match",
+          "SQL {'strength': '10 mg', 'form': 'Tablet'} -> 0 hit(s)",
+          "semantic 'Strength: 10 mg | Form: Tablet | zolpidem' top-10 -> 10 hit(s)"
+        ],
+        "candidates": [
+          "MED-0162 (vector)",
+          "MED-0235 (vector)",
+          "MED-0130 (vector)",
+          "MED-0234 (vector)",
+          "MED-0225 (vector)",
+          "MED-0020 (vector)",
+          "MED-0006 (vector)",
+          "MED-0021 (vector)",
+          "MED-0224 (vector)",
+          "MED-0108 (vector)"
+        ]
+      },
+      {
+        "agent": "3. Answer Generator",
+        "draft": "Found 10 matching record(s):\n- [MED-0162] Brar | Gliclazide 80 mg Tablet | Meghna Labs\n- [MED-0235] Zexa | Montelukast 10 mg Tablet | Sundarban Healthcare\n- [MED-0130] Zita | Domperidone 10 mg Tablet | Kushiara Laboratories\n- [MED-0234] Zexa | Montelukast 5 mg Chewable Tablet | Sundarban Healthcare\n- [MED-0225] Finixex | Montelukast 10 mg Tablet | Meghna Labs\n- [MED-0020] Zuda | Amlodipine 10 mg Tablet | Kushiara Laboratories\n- [MED-0006] Bedin | Amlodipine 10 mg Tablet | Meghna Labs\n- [MED-0021] Zuda | Amlodipine 5 mg Tablet | Kushiara Laboratories\n- [MED-0224] Finixex | Montelukast 5 mg Chewable Tablet | Meghna Labs\n- [MED-0108] Prexex | Diclofenac 50 mg Tablet | Meghna Labs\n\nSource: product database records only. This is not clinical or substitution advice."
+      },
+      {
+        "agent": "4. Evidence Verifier",
+        "decision": "retry",
+        "accepted": [],
+        "rejected": {
+          "MED-0162": "strength 80 mg != 10 mg",
+          "MED-0235": "unrecognised term 'zolpidem' does not match this record",
+          "MED-0130": "unrecognised term 'zolpidem' does not match this record",
+          "MED-0234": "strength 5 mg != 10 mg",
+          "MED-0225": "unrecognised term 'zolpidem' does not match this record",
+          "MED-0020": "unrecognised term 'zolpidem' does not match this record",
+          "MED-0006": "unrecognised term 'zolpidem' does not match this record",
+          "MED-0021": "strength 5 mg != 10 mg",
+          "MED-0224": "strength 5 mg != 10 mg",
+          "MED-0108": "strength 50 mg != 10 mg"
+        },
+        "unsupported_citations": [],
+        "feedback": "no retrieved record satisfies the criteria (mismatched fields: strength, unrecognised; unresolved terms: ['zolpidem'])"
+      },
+      {
+        "agent": "2. Retrieval Agent",
+        "attempt": 2,
+        "strategy": "broad",
+        "log": [
+          "attempt 2: strategy=broad",
+          "re-grounding found no better match",
+          "SQL {} -> 0 hit(s)",
+          "semantic 'Strength: 10 mg | Form: Tablet | zolpidem' top-20 -> 20 hit(s)"
+        ],
+        "candidates": [
+          "MED-0162 (vector)",
+          "MED-0235 (vector)",
+          "MED-0130 (vector)",
+          "MED-0234 (vector)",
+          "MED-0225 (vector)",
+          "MED-0020 (vector)",
+          "MED-0006 (vector)",
+          "MED-0021 (vector)",
+          "MED-0224 (vector)",
+          "MED-0108 (vector)",
+          "MED-0192 (vector)",
+          "MED-0050 (vector)",
+          "MED-0164 (vector)",
+          "MED-0159 (vector)",
+          "MED-0017 (vector)"
+        ]
+      },
+      {
+        "agent": "3. Answer Generator",
+        "draft": "Found 10 matching record(s):\n- [MED-0162] Brar | Gliclazide 80 mg Tablet | Meghna Labs\n- [MED-0235] Zexa | Montelukast 10 mg Tablet | Sundarban Healthcare\n- [MED-0130] Zita | Domperidone 10 mg Tablet | Kushiara Laboratories\n- [MED-0234] Zexa | Montelukast 5 mg Chewable Tablet | Sundarban Healthcare\n- [MED-0225] Finixex | Montelukast 10 mg Tablet | Meghna Labs\n- [MED-0020] Zuda | Amlodipine 10 mg Tablet | Kushiara Laboratories\n- [MED-0006] Bedin | Amlodipine 10 mg Tablet | Meghna Labs\n- [MED-0021] Zuda | Amlodipine 5 mg Tablet | Kushiara Laboratories\n- [MED-0224] Finixex | Montelukast 5 mg Chewable Tablet | Meghna Labs\n- [MED-0108] Prexex | Diclofenac 50 mg Tablet | Meghna Labs\n\nSource: product database records only. This is not clinical or substitution advice."
+      },
+      {
+        "agent": "4. Evidence Verifier",
+        "decision": "abstain",
+        "accepted": [],
+        "rejected": {
+          "MED-0162": "strength 80 mg != 10 mg",
+          "MED-0235": "unrecognised term 'zolpidem' does not match this record",
+          "MED-0130": "unrecognised term 'zolpidem' does not match this record",
+          "MED-0234": "strength 5 mg != 10 mg",
+          "MED-0225": "unrecognised term 'zolpidem' does not match this record",
+          "MED-0020": "unrecognised term 'zolpidem' does not match this record",
+          "MED-0006": "unrecognised term 'zolpidem' does not match this record",
+          "MED-0021": "strength 5 mg != 10 mg",
+          "MED-0224": "strength 5 mg != 10 mg",
+          "MED-0108": "strength 50 mg != 10 mg"
+        },
+        "unsupported_citations": [],
+        "feedback": "no retrieved record satisfies the criteria (mismatched fields: strength, unrecognised; unresolved terms: ['zolpidem'])"
+      }
+    ]
+  }
+]

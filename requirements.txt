@@ -1,0 +1,16 @@
+# Tested with Python 3.14 on Windows 11 (CPU only). Python >= 3.10 should work.
+# CPU-only PyTorch (smaller download):
+#   pip install torch --index-url https://download.pytorch.org/whl/cpu
+torch>=2.2
+sentence-transformers>=3.0     # all-MiniLM-L6-v2 embeddings
+chromadb>=1.0                  # vector store
+langgraph>=0.2                 # multi-agent orchestration
+SQLAlchemy>=2.0                # SQLite (default) / MySQL structured store
+PyMySQL>=1.1                   # MySQL driver (only needed when DB_URL points to MySQL)
+rapidfuzz>=3.0                 # fuzzy grounding of misspelled names
+pandas>=2.0
+matplotlib>=3.8
+python-dotenv>=1.0
+streamlit>=1.35                # demo UI
+openai>=1.40                   # optional: OpenAI-compatible LLM (OpenAI, Groq, Ollama, LM Studio)
+anthropic>=0.40                # optional: Anthropic LLM

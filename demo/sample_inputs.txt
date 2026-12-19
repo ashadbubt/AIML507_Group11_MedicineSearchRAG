@@ -1,0 +1,19 @@
+# One question per line. Lines starting with # are ignored.
+# Proposal example (slide 8): alternatives from another company
+Find products matching Napa 500, but from another company.
+# Exact lookup
+Which company makes Seclo?
+# Misspelled brand name
+napaa 500
+# Misspelled generic name
+montelucast 5 mg chewable tablets
+# Multi-condition with an excluded manufacturer
+Which companies other than Square make Fexofenadine 120 mg tablets?
+# Comparison
+Compare Bedin 10 mg and Branusov 10 mg.
+# Product that does not exist -> verifier rejects candidates, retries, then abstains
+Napa 650
+# Unsupported: clinical question
+What are the side effects of Seclo 20 mg?
+# Unsupported: medicine not in the corpus
+Show Zolpidem 10 mg tablets.

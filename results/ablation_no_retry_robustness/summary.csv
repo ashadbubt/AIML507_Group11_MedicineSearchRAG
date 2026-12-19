@@ -1,0 +1,2 @@
+system,accuracy,acc_exact_lookup,acc_misspelled_ambiguous,acc_multi_condition,acc_unsupported,precision,recall,f1,faithfulness,retrieval_precision,retrieval_recall,abstention_on_unsupported,false_abstention_rate,avg_retries,latency_ms_mean,latency_ms_p95,llm_calls_mean,llm_tokens_mean,context_tokens_est_mean
+Multi-agent (ours),0.8,0.875,0.5,0.8,1.0,0.7647,0.7647,0.7647,1.0,0.5611,1.0,1.0,0.2353,0.0,9.94,10.955,0.0,0.0,230.7
